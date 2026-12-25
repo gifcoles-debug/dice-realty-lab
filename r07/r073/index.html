@@ -52,7 +52,7 @@ nav{margin:22px 0 18px;gap:6px;border-bottom:1px solid var(--border)}nav button{
 <div id="brands" class="profiles"></div>
 <h3>累積已核對的欄位排列</h3><p>請先核對本批原件。只保存品牌代碼、表單類別及白名單欄位順序，不保存原文、數值、案號與照片。相同排列只計一次。不同瀏覽器分開保存。</p>
 <div class="actions"><button class="primary" id="save">確認並記錄本批版型</button><button id="export">匯出版型庫</button><button id="forget">清除自存版型</button></div>
-<div id="memo" class="aside"></div><details><summary>查看已儲存的版型</summary><div id="catalog"></div></details>
+<div id="verifyBox" class="aside" hidden><b id="question"></b><div class="actions"><button id="proceed" class="primary">確認</button><button id="cancel">取消</button></div></div><div id="memo" class="aside"></div><details><summary>查看已儲存的版型</summary><div id="catalog"></div></details>
 </article></section>
 <footer>地策 R07.3 · 測試環境　｜　頁面不連接接單、金流或發布服務。關閉頁面後，本批輸入不會由程式保存。<br>
 手寫數字訓練資料採用 E. Alpaydin 與 C. Kaynak 的 <a href="https://doi.org/10.24432/C50P49" rel="noopener noreferrer" target="_blank">UCI Optical Recognition of Handwritten Digits</a>（1998，<a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>），使用 scikit-learn 收錄的 1,797 筆資料重新訓練分類器。</footer>
@@ -231,6 +231,7 @@ const nameOf=x=>Core.profiles.find(v=>v.code===x)?.name||'未辨品牌'
 const demo="永慶不動產｜委託附件｜標的代碼：DM8512｜完整建號：示範市測試區青山段00001234建號｜第2頁/共2頁\n住商不動產｜一般委託銷售契約書｜委售編號：DEMO7301｜委託總價：850萬元｜第1頁/共2頁\n永慶不動產｜專任委託銷售契約書｜委託編號：DEMO7301｜標的代碼：DM8512｜完整建號：示範市測試區青山段00001234建號｜售價：1260萬元｜第1頁/共2頁\n住商不動產｜物件附表｜合約編號：DEMO7301｜售價：850萬元｜第2頁/共2頁\n信義房屋｜物件附表｜總價：850萬元｜第2頁/共2頁",dbkey='dice.r073.patterns.v1'
 let state={rows:[],packs:[]},files=[],plan=[],generation=0,working=false,examples=true
 function tab(id){
+ cancelAction()
  for(const btn of document.querySelectorAll('nav button')){
   let on=btn.dataset.tab===id
   btn.setAttribute('aria-selected',String(on));$(btn.dataset.tab).hidden=!on
@@ -266,15 +267,22 @@ function renderDB(msg){
  $('save').disabled=examples||!list.length
  set('memo',msg||(examples?'合成範例不會寫入版型庫。':'本批可核對 '+list.length+' 頁，已知版型 '+list.filter(r=>bag.has(layoutOf(r))).length+' 頁。')+' 目前共 '+bag.size+' 種自存版型。')
 }
-click('save',()=>{
- if(examples||!confirm('已逐頁核對欄位排列？只將欄位名稱存入這個瀏覽器。'))return
+let pendingAction=null
+function cancelAction(){pendingAction=null;$('verifyBox').hidden=true}
+function ask(message,yes){pendingAction=yes;set('question',message);$('verifyBox').hidden=false;$('proceed').focus()}
+click('cancel',cancelAction)
+click('proceed',()=>{const f=pendingAction;cancelAction();if(f)f()})
+click('save',()=>{if(!examples)ask('已逐頁核對欄位排列？只將欄位名稱存入這個瀏覽器。',storeLayouts)})
+function storeLayouts(){
+ if(examples)return
  const b=patterns(),old=b.size;for(const r of state.rows)if(r.group&&r.labels.length)b.add(layoutOf(r))
  if(b.size>2000)return renderDB('已達 2,000 種上限，請先匯出備份。')
  try{localStorage.setItem(dbkey,JSON.stringify([...b]));paint();renderDB('已新增 '+(b.size-old)+' 種，合計 '+patterns().size+' 種版型。')}catch{renderDB('瀏覽器無法儲存，請檢查隱私設定。')}
-})
-click('forget',()=>{if(confirm('要刪除這個瀏覽器已保存的版型嗎？'))try{localStorage.removeItem(dbkey);paint()}catch{renderDB('無法清除，請檢查瀏覽器設定。')}})
+}
+click('forget',()=>ask('要刪除這個瀏覽器已保存的版型嗎？',()=>{try{localStorage.removeItem(dbkey);paint()}catch{renderDB('無法清除，請檢查瀏覽器設定。')}}))
 click('export',()=>jsonDownload('DICE-R073-patterns.json',{version:'073.1',profiles:Core.profiles,layouts:[...patterns()]}))
 function paint(){
+ cancelAction()
  const bag=patterns(),h=state.rows.filter(r=>!r.group)
  set('total',state.rows.length);set('joined',state.packs.length);set('hold',h.length);set('source',examples?'合成範例':'本批輸入')
  $('packs').replaceChildren()
@@ -343,7 +351,23 @@ $('uploads').onchange=async()=>{
 click('download',()=>{
  if(working)return
  const ok=plan.filter(f=>f.state==='待複核')
- if(ok.length)download('DICE-R073-review-photos.zip',Core.archive(ok.map(f=>[f.key.split('__').join('/')+'/'+f.hash+'.'+f.type,f.bytes])),'application/zip')
+ if(!ok.length)return
+ try{
+   const entries=ok.map(f=>[f.key.split('__').join('/')+'/'+f.hash+'.'+f.type,f.bytes])
+   const parts=Core.archive(entries),count=entries.length
+   const end=new DataView(parts.at(-1).buffer)
+   let off=0,idx=0
+   if(end.getUint32(0,true)!==0x06054b50||end.getUint16(10,true)!==count)throw Error()
+   for(let i=0;i<count;i++){
+    const raw=parts[2*i],central=parts[2*count+i],p=new DataView(raw.buffer),q=new DataView(central.buffer)
+    if(p.getUint32(0,true)!==0x04034b50||q.getUint32(0,true)!==0x02014b50||q.getUint32(42,true)!==off||p.getUint32(18,true)!==entries[i][1].length||p.getUint32(14,true)!==q.getUint32(16,true)||parts[i*2+1]!==entries[i][1])throw Error()
+    if(String.fromCharCode(...raw.slice(30))!==entries[i][0]||String.fromCharCode(...central.slice(46))!==entries[i][0])throw Error()
+    off+=raw.length+entries[i][1].length;idx+=central.length
+   }
+   if(end.getUint32(16,true)!==off||end.getUint32(12,true)!==idx)throw Error()
+   download('DICE-R073-review-photos.zip',parts,'application/zip')
+   set('filesInfo','已核對 ZIP 分案路徑與原始位元組，共 '+count+' 張。請在瀏覽器確認下載。')
+ }catch{set('filesInfo','封裝未通過檢查，請分批重試。')}
 })
 const pad=$('pad'),ctx=pad.getContext('2d',{willReadFrequently:true})
 let drawing=null,inkEpoch=0
