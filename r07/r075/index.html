@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src data:">
+<title>地策 R07.5｜文件核對台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6ef;color:#123c32;font:16px/1.65 "Microsoft JhengHei","PingFang TC",sans-serif}header,main{width:min(1100px,92%);margin:auto}header,.row,.toolbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{padding:22px 0;font-size:14px}header b{letter-spacing:3px;font-size:22px}a{margin-left:auto;color:#155e4d}section,.tile{background:white;border:1px solid #dce4db;border-radius:18px;padding:24px}.hero{background:#103e34;color:white;padding:clamp(22px,4vw,42px);display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:clamp(25px,4vw,38px);margin:5px 0}h2{font-size:20px}p,small{font-size:14px;color:#536960}.hero p{color:#d9e8e0}.hero small{letter-spacing:2px;color:#ebce8f}button,select{font:inherit;cursor:pointer;font-weight:bold;padding:10px 18px;border:1px solid #cfdbd1;background:#f4f7f2;color:#174f42;border-radius:10px}.hero button{background:#f4d99d;color:#153b30;border:0}.hero button:hover{background:#ffebbe}button:focus-visible,select:focus-visible{outline:3px solid #d89c3f}#state{font-weight:bold;font-size:14px;display:block;background:#e3ece3;padding:4px 12px;border-radius:20px}#state[data-on="1"]{background:#115c47;color:white}.row,.toolbar{justify-content:space-between}.row{margin:18px 0}.toolbar{margin-bottom:18px}ol{padding-left:22px;margin-bottom:0}li{padding:5px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.tile{padding:14px 20px}.tile b{display:block;font-size:30px}#summary{padding:12px 18px;background:#ebf2e9;border-radius:12px;margin-bottom:16px}.warn{color:#884500}ul{list-style:none;padding:0;margin:0}ul li{display:grid;grid-template-columns:55px 1fr 1.25fr 1.25fr 1.4fr;gap:12px;font-size:14px;padding:14px 0;border-top:1px solid #e1e7e0;align-items:baseline}ul li small{display:block;font-size:13px}.pill{font-weight:bold;color:#135945}footer{margin:22px 0 40px;font-size:13px;color:#526c61}#notice{overflow-wrap:anywhere}#clear{padding:6px 14px}#list:empty:after{content:"此分類沒有文件。"}[hidden]{display:none!important}
+@media(max-width:720px){.stats{grid-template-columns:1fr 1fr}.tile{padding:10px 15px}section{padding:18px}ul li{grid-template-columns:42px 1fr 1fr;gap:4px 10px}ul li span:nth-child(4){grid-column:2}.row{gap:6px}header{gap:10px}header a{font-size:13px}.hero button{width:100%}#state{font-size:13px}}
+#ack{background:#e3ede3;padding:10px 16px;margin-bottom:14px;border-radius:10px;color:#174b3c}#state{overflow-wrap:anywhere}#state[data-on="1"]{background:#145c48}#notice{max-width:100%}header{line-height:1.35}li span{overflow-wrap:anywhere}.hero p{max-width:535px}
+</style></head>
+<body><header><b>地策</b><span>R07.5 測試版</span><a href="../r074/">回到 R07.4</a></header>
+<main>
+<section class="hero"><div><small>WINDOWS　／　跨品牌文件初審</small><h1>委託文件核對台</h1><p>僅供測試 ｜ 自動合案、正式建單均已關閉。原件與金額留在 Windows。</p></div>
+<button id="choose">匯入去識別回執</button><input hidden id="file" type="file" accept=".json,application/json"></section>
+<div class="row"><span id="state" role="status">等待工作站摘要</span><p id="notice" aria-live="polite">僅供核對，不會送出訂單。</p><button id="clear" hidden>清空本批</button></div>
+<p id="ack" hidden role="status"></p><section id="welcome"><h2>從 Windows 送入辨識結果</h2>
+<ol><li>在已安裝地策的工作站執行 <b>Start-R075.cmd</b>，讀取桌面「地策」資料夾。</li>
+<li>辨識完成後，工作站會開啟專屬分頁。頁面核對摘要後會下載一份測試回執，供工作站核對。</li>
+<li>如自動開啟受阻，可用上方按鈕匯入同批的 DICE075.json。手動載入不會回報自動連線成功。</li></ol>
+<p>請勿選取契約原件、影像或原始 OCR 檔。重新整理會清除本頁資料。</p></section>
+<div id="review" hidden><div class="stats">
+<div class="tile"><small>文件總頁數</small><b id="total"></b></div>
+<div class="tile"><small>讀到品牌全名</small><b id="brand"></b></div>
+<div class="tile"><small>有完整識別碼的分組頁</small><b id="exact"></b></div>
+<div class="tile"><small>影像候選頁</small><b id="candidate"></b></div></div>
+<section><div class="toolbar"><h2>逐頁核對</h2><select aria-label="篩選文件" id="filter"><option value="all">全部頁面</option><option value="brand">品牌線索</option><option value="hand">手寫欄位</option><option value="reg">地建號</option><option value="risk">影像候選與未分組</option></select></div>
+<div id="summary"></div><ul id="list"></ul></section></div>
+<footer>地號與建號分開比對。同標的僅代表附件線索，不能證明同一委託。圖標相符時仍需核對全名。所有分組保留人工複核。</footer>
+</main><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const types='待辨識 產權調查 續頁 土地標示 行情參考 建物登記 土地登記 建物圖 地籍圖 擔保附表 專任委託 一般委託 租賃委託 銷售委託 現況說明 租賃資料 所有權狀 附表'.split(' ');
+const brands='無全名 永慶不動產 永慶房屋 信義房屋 住商不動產 台灣房屋 有巢氏房屋 中信房屋 台慶不動產 太平洋房屋 東森房屋 全國不動產 大家房屋'.split(' ');
+const marks=['','僅圖標，待核','圖標及字樣','文字辨識','品牌衝突','圖標候選，需核名'];
+const method=['','完整抬頭','抬頭與數字','圖籍抬頭','影像候選','辨識衝突'];
+const field=['總價','月租','押金','坪數','格局','期間'];
+const hand=['','手寫候選，待核','手寫不清','版型待核'];
+let rows=[],pending=null,generation=0;
+function valid(doc){
+ if(!doc||Object.keys(doc).sort().join()!=='rows,schema'||doc.schema!=='DICE-075-1'||!Array.isArray(doc.rows)||!doc.rows.length||doc.rows.length>150)return false;
+ const groups=new Map();
+ for(const r of doc.rows){
+  if(!Array.isArray(r)||r.length!==11||!r.every((n,i)=>Number.isInteger(n)&&n>=0&&n<=[17,12,5,3,150,999,999,5,3,63,1][i]))return false;
+  const [k,b,s,t,g,f,n,m,h]=r;
+  if(Boolean(b)!==[2,3,5].includes(s)||Boolean(g)!==Boolean(t)||Boolean(f)!==Boolean(n)||f>n||g&&(s===4||m===5||k===4)||h&&![10,11,13].includes(k))return false;
+  if(t===1&&(!f||!s||s===5||r[10])||t===2&&![5,7].includes(k)||t===3&&![6,8].includes(k)||t>1&&!m||m===4&&![5,6].includes(k))return false;
+  if(g){if(!groups.has(g))groups.set(g,[]);groups.get(g).push(r)}
+ }
+ for(const a of groups.values()){
+  if(a.length<2||new Set(a.map(r=>r[3])).size!==1||new Set(a.filter(r=>r[1]).map(r=>r[1])).size>1||a.every(r=>r[7]===4))return false;
+  if(a[0][3]===1&&(a.filter(r=>r[1]).length<2||new Set(a.map(r=>r[6])).size!==1||new Set(a.map(r=>r[5])).size!==a.length))return false;
+ }
+ return true
+}
+function reset(){
+ generation++;pending=null;rows=[];$('list').replaceChildren();$('summary').replaceChildren();
+ for(const i of ['total','brand','exact','candidate'])$(i).textContent='';
+ $('state').dataset.on='0';$('state').textContent='等待工作站摘要';$('notice').textContent='僅供核對，不會送出訂單。';$('clear').hidden=$('review').hidden=true;$('welcome').hidden=false;$('filter').value='all';$('file').value='';$('ack').hidden=true;$('ack').textContent=''
+}
+function render(){
+ const list=$('list');list.replaceChildren();
+ rows.forEach(([k,b,s,t,g,f,n,m,h,v,w],i)=>{
+  if(!({all:true,brand:s,hand:h,reg:[5,6,7,8,9].includes(k),risk:!t||m===4})[$('filter').value])return;
+  const li=document.createElement('li');
+  function item(label,sub='',cls=''){const x=document.createElement('span');x.textContent=label;x.className=cls;if(sub){const y=document.createElement('small');y.textContent=sub;x.append(y)}li.append(x)}
+  item('P'+String(i+1).padStart(2,'0'));item(types[k],f?f+' / '+n+' 頁':'');item(brands[b],marks[s],s===4||s===5?'warn':'');
+  item(t?['','案卷','建號組','地號組'][t]+' '+g:'未分組',t===1?'案號及頁序':method[m],m===4?'warn':'pill');
+  item(field.filter((_,j)=>v&(1<<j)).join('、')||'—',[hand[h],k===4?'行情排除':w?'另有待核項目':''].filter(Boolean).join(' · '),h||w?'warn':'');list.append(li)
+ })
+}
+function receive(d,label){
+ reset();
+ if(!valid(d)){$('notice').textContent='回執格式或分組矛盾，已停止載入。';return false}
+ rows=d.rows;const count=fn=>rows.filter(fn).length;
+ $('state').textContent=label;$('state').dataset.on='1';$('notice').textContent='僅供人工核對，分組為候選。';
+ $('review').hidden=$('clear').hidden=false;$('welcome').hidden=true;
+ $('total').textContent=rows.length;$('brand').textContent=count(r=>r[1]&&r[2]!==5);$('exact').textContent=count(r=>r[3]&&r[7]!==4);$('candidate').textContent=count(r=>r[3]&&r[7]===4);
+ const msg=['未分組 '+count(r=>!r[3])+' 頁','圖標待核 '+count(r=>r[2]===1||r[2]===5)+' 頁','手寫候選 '+count(r=>r[8]===1)+' 頁'];
+ for(const g of new Set(rows.filter(r=>r[3]===1).map(r=>r[4]))){const a=rows.filter(r=>r[4]===g);msg.push('案卷 '+g+' 缺 '+(a[0][6]-a.length)+' 頁')}
+ $('summary').textContent=msg.join('　／　');render();return true
+}
+$('filter').onchange=render;$('clear').onclick=reset;$('choose').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;reset();const id=generation;
+ try{if(f.size>65536||!f.name.toLowerCase().endsWith('.json'))throw Error();const data=JSON.parse(await f.text());if(id===generation)receive(data,'手動匯入 · 來源待核')}
+ catch{if(id===generation)$('notice').textContent='無法讀取。請使用本機輸出的去識別 JSON。'}
+};
+
+// Only numeric evidence categories can be transported. The fragment is consumed locally.
+const fragment=location.hash.slice(1);
+if(fragment)history.replaceState(null,'',location.pathname+location.search);
+const hex=a=>Array.from(new Uint8Array(a),x=>x.toString(16).padStart(2,'0')).join('');
+async function consume(f){
+ const current=generation;
+ try{
+  const m=/^w75\.([a-f0-9]{24})\.([a-f0-9]{64})\.([A-Za-z0-9_-]{8,8000})$/.exec(f);
+  if(!m||window!==window.top||!crypto.subtle)throw Error();
+  const [,run,hash,b64]=m;
+  const zipped=Uint8Array.from(atob(b64.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0));
+  const reader=new Blob([zipped]).stream().pipeThrough(new DecompressionStream('deflate')).getReader();
+  const bytes=[];
+  for(;;){
+   const {done,value}=await reader.read();if(done)break;
+   if(bytes.length+value.length>8192){await reader.cancel();throw Error()}
+   bytes.push(...value)
+  }
+  const doc=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(bytes)));
+  if(!valid(doc)||JSON.stringify(doc)!==String.fromCharCode(...bytes))throw Error();
+  const actual=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(run+'.'+JSON.stringify(doc))));
+  if(actual!==hash||current!==generation)throw Error();
+  if(!receive(doc,'Windows 自動載入 · 測試'))return;
+  const seen=generation;
+  if($('list').childElementCount!==doc.rows.length)throw Error();
+  const shown=['total','brand','exact','candidate'].map(id=>Number($(id).textContent));
+  const receipt={version:'DICE-075-ACK-1',run,digest:actual,shown,mode:'REVIEW_ONLY',merge:false,order:false};
+  if(seen!==generation)return;
+  const link=document.createElement('a');link.download='DICE075-'+run+'.json';
+  const file=URL.createObjectURL(new Blob([JSON.stringify(receipt)],{type:'application/json'}));
+  link.href=file;document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(file),30000);
+  $('ack').textContent='本批 '+run.slice(-6)+'　已產生 '+shown[0]+' 頁回執。請以工作站收到的核對結果為準。重新整理會清空本頁。';$('ack').hidden=false
+ }catch{
+  if(current===generation){reset();$('notice').textContent='摘要格式不符或核對失敗，未產生回執。'}
+ }
+}
+if(fragment)consume(fragment);
+window.addEventListener('pagehide',reset);
+</script></body></html>
