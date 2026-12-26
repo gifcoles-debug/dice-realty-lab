@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; img-src data: blob:; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e3540"><meta name="robots" content="noindex">
+<title>地策｜空屋再招租工作台</title><style>
+*{box-sizing:border-box}
+:root{--ink:#153541;--green:#097762;--line:#dfe7e8;--muted:#587078;--dim:#f6f9f9;--hot:#ad472c;color:var(--ink);font:16px/1.55 "Segoe UI","Microsoft JhengHei","Noto Sans TC",sans-serif;background:#f4f7f8;font-variant-numeric:tabular-nums}
+body,h1,h2,h3,p{margin:0}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button,.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:9px 15px;min-height:42px;border-radius:9px;background:white;border:1px solid #ccd9dd;font-size:.93rem;font-weight:600;white-space:nowrap;transition:.15s}button:hover{border-color:#7fa59e;background:#f5faf9}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #1aa78880;outline-offset:2px}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.wrap{width:min(1200px,92%);margin:auto}.icon{width:19px;height:19px;flex-shrink:0;vertical-align:middle}.primary{background:var(--green);border-color:var(--green);color:#fff}.primary:hover{background:#085849}.danger{color:var(--hot)}.plain,nav button,footer button{border:0;background:none;padding:5px 7px;min-height:34px}.small,small,.note,footer{font-size:.875rem;color:var(--muted)}.note{line-height:1.7}.muted{color:var(--muted)}.money{font-family:"Segoe UI",sans-serif;letter-spacing:-.02em}
+header{background:white;border-bottom:1px solid var(--line)}.head{min-height:75px;gap:42px}.brand{font-size:1.46rem;font-weight:800;letter-spacing:.05em;gap:7px}.brand span{letter-spacing:.12em;color:var(--green);font-size:.85rem;margin:6px 0 0 0}.store{margin-left:auto;gap:10px}.store select{padding-left:31px;border:0;background-color:transparent;font-weight:600;width:auto}.store label{position:relative}.store svg{position:absolute;top:12px;left:6px}.mark{color:#7a5c25;background:#fff3d8;padding:4px 9px;font-size:.8rem;border-radius:6px;font-weight:600}
+nav.row{gap:20px}nav button{height:75px;border-radius:0;border-bottom:3px solid transparent;padding:4px 9px 0;color:#59717b;font-size:1rem}nav button.on{color:var(--green);border-bottom-color:var(--green)}
+.title{margin:32px auto 21px;gap:12px}.title>div:first-child{gap:18px}.date{font-size:.9rem;display:inline-flex;gap:8px;align-items:center;color:var(--muted)}h1{font-size:1.9rem;letter-spacing:.02em}h2{font-size:1.2rem}h3{font-size:1.04rem}
+.banner{position:relative;border-radius:17px;background:#0e3540 url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MjAgMjAwIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0ibmlnaHQiIHgxPSIwIiB5MT0iLjQiIHgyPSIuOTIiIHkyPSIuOTUiPjxzdG9wIHN0b3AtY29sb3I9IiMwZTM1NDAiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiMxNzY2NzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2YWIzYTkiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImZhZGUiPjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIiBzdG9wLW9wYWNpdHk9IjAiLz48c3RvcCBvZmZzZXQ9Ii40IiBzdG9wLWNvbG9yPSJ3aGl0ZSIvPjwvbGluZWFyR3JhZGllbnQ+PG1hc2sgaWQ9Im0iPjxyZWN0IHdpZHRoPSI2MjAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI2ZhZGUpIi8+PC9tYXNrPgo8cGF0dGVybiB3aWR0aD0iOCIgaGVpZ2h0PSI3IiBpZD0icCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHJlY3Qgd2lkdGg9IjQiIGhlaWdodD0iMS42IiB4PSIxIiB5PSIyIiBmaWxsPSIjNzljNWJkIiBvcGFjaXR5PSIuNTUiLz48L3BhdHRlcm4+CjxwYXR0ZXJuIHdpZHRoPSI1IiBoZWlnaHQ9IjUiIGlkPSJxIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cmVjdCB3aWR0aD0iMSIgaGVpZ2h0PSIzIiB4PSIxIiBmaWxsPSIjOGNjZmJlIiBvcGFjaXR5PSIuNSIvPjwvcGF0dGVybj48L2RlZnM+CjxnIG1hc2s9InVybCgjbSkiPjxyZWN0IHdpZHRoPSI2MjAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI25pZ2h0KSIvPgo8Y2lyY2xlIGN4PSI0NjkiIGN5PSI3OCIgcj0iNTEiIGZpbGw9IiM5Y2U4YmQiIG9wYWNpdHk9Ii4xMiIvPjxjaXJjbGUgY3g9IjQ2OSIgY3k9Ijc4IiByPSIzOSIgZmlsbD0iI2ZmZGI5NCIvPgo8ZyBzdHJva2U9IiNiOWUxY2UiIHN0cm9rZS13aWR0aD0iMS4zIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik00MDggMzRxNCAtMiA5IDNxMyAtNiA5IC02TTUxNiA1MXE1IC0yIDggMnEyIC01IDcgLTVNMzEyIDU2cTQgLTEgNyAzcTMgLTQgNiAtNCIvPjxwYXRoIG9wYWNpdHk9Ii41IiBkPSJNMTM0IDgyaDExOW0tNzQgLThoMzZtNTUgLTM0aDMybS01MSA3aDI3bTI1MiAtMTZoOTlNNDc5IDg5aDEwNW0tMzIgLThoNDYiLz48L2c+CjxwYXRoIGZpbGw9IiM0Zjk5OWIiIGQ9Ik00NSAxMzhRMTEwIDkzIDE1MSAxMTVMMjQ2IDc3IDI5MCA5OSAzMTAgODkgMzI3IDk5IDM3MSA4MyA0MjYgMTE0IDQ4OSA5MSA1MjMgMTA4IDYwNSA2OSA2NDEgOThWMTc2SDBaIi8+CjxwYXRoIGZpbGw9IiMyYzdkODQiIGQ9Ik0wIDEyM0wxMDMgODggMTcyIDEyNyAyMTkgMTAyIDI0NiAxMTggMzAxIDk2IDMzNyAxMTUgNDQ3IDk5IDUyNiAxMjkgNjE3IDkxIDY0NCAxMzZWMTY3SDBaIi8+CjxnIGZpbGw9IiMyMTYxNmUiPjxyZWN0IHg9Ijg4IiB5PSI5MiIgd2lkdGg9IjkiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIxMDQiIHk9IjExMSIgd2lkdGg9IjE1IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMTIwIiB5PSI5NCIgd2lkdGg9IjIxIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMTM2IiB5PSIxMTMiIHdpZHRoPSIxMCIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjE1MiIgeT0iOTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjE2OCIgeT0iMTE1IiB3aWR0aD0iMjIiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIxODQiIHk9Ijk4IiB3aWR0aD0iMTEiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIyMDAiIHk9IjExNyIgd2lkdGg9IjE3IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMjE2IiB5PSIxMDAiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjIzMiIgeT0iMTE5IiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIyNDgiIHk9IjEwMiIgd2lkdGg9IjE4IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMjY0IiB5PSIxMjEiIHdpZHRoPSIyNCIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjI4MCIgeT0iMTA0IiB3aWR0aD0iMTMiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIyOTYiIHk9IjEyMyIgd2lkdGg9IjE5IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMzEyIiB5PSIxMDYiIHdpZHRoPSIyNSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjMyOCIgeT0iMTI1IiB3aWR0aD0iMTQiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIzNDQiIHk9IjEwOCIgd2lkdGg9IjIwIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMzYwIiB5PSIxMjciIHdpZHRoPSI5IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMzc2IiB5PSIxMTAiIHdpZHRoPSIxNSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjM5MiIgeT0iOTMiIHdpZHRoPSIyMSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjQwOCIgeT0iMTEyIiB3aWR0aD0iMTAiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI0MjQiIHk9Ijk1IiB3aWR0aD0iMTYiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI0NDAiIHk9IjExNCIgd2lkdGg9IjIyIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNDU2IiB5PSI5NyIgd2lkdGg9IjExIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNDcyIiB5PSIxMTYiIHdpZHRoPSIxNyIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjQ4OCIgeT0iOTkiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjUwNCIgeT0iMTE4IiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI1MjAiIHk9IjEwMSIgd2lkdGg9IjE4IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNTM2IiB5PSIxMjAiIHdpZHRoPSIyNCIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjU1MiIgeT0iMTAzIiB3aWR0aD0iMTMiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI1NjgiIHk9IjEyMiIgd2lkdGg9IjE5IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNTg0IiB5PSIxMDUiIHdpZHRoPSIyNSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjYwMCIgeT0iMTI0IiB3aWR0aD0iMTQiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI2MTYiIHk9IjEwNyIgd2lkdGg9IjIwIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNjMyIiB5PSIxMjYiIHdpZHRoPSI5IiBoZWlnaHQ9Ijc1Ii8+PC9nPgo8ZyBmaWxsPSIjMTY0ODU3IiBzdHJva2U9IiM3Y2JiYWQiIHN0cm9rZS13aWR0aD0iLjgiPjxwYXRoIGQ9Ik0zNDggMTU5VjgwaDEzVjUwaDdWMzBoMTlWNTBoN1Y4MGgxNHY3OWgtMTl2LTM2bC0xMS0xMy0xMSAxM3YzNnoiLz48cGF0aCBkPSJNMzc4IDMwVjVtLTQgMjNWMTdNMzYxIDgwdjc4bTMzIDBWODBNMzY4IDMwdjc4bDEwLTggOSA4VjMwIiBmaWxsPSJub25lIi8+PHBhdGggZmlsbD0idXJsKCNxKSIgZD0iTTM0OSA4MmgxN3Y3NGgtMTd6TTM4OSA4MmgxOXY3NGgtMTl6TTM2OSAzM2gxN3Y2NmgtMTd6Ii8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjggMTAwKSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDI5IC01IDcgNXY1OWgtMzZ6Ii8+PHJlY3Qgd2lkdGg9IjI5IiBoZWlnaHQ9IjU3IiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDhoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI5NiAxMTEpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMTggLTUgNyA1djQ4aC0yNXoiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iNDYiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgOWg1bTEgMTVoM20tOSA2aDMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzIzIDg5KSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDExIC01IDcgNXY3MGgtMTh6Ii8+PHJlY3Qgd2lkdGg9IjExIiBoZWlnaHQ9IjY4IiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDEwaDVtMSAxNWgzbS05IDZoMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MTcgMTAxKSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDIxIC01IDcgNXY1OGgtMjh6Ii8+PHJlY3Qgd2lkdGg9IjIxIiBoZWlnaHQ9IjU2IiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDExaDVtMSAxNWgzbS05IDZoMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NTIgMTI0KSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDE1IC01IDcgNXYzNWgtMjJ6Ii8+PHJlY3Qgd2lkdGg9IjE1IiBoZWlnaHQ9IjMzIiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDEyaDVtMSAxNWgzbS05IDZoMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjQgNjcpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMjUgLTUgNyA1djkyaC0zMnoiLz48cmVjdCB3aWR0aD0iMjUiIGhlaWdodD0iOTAiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTNoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU5MCA5NikiPjxwYXRoIGZpbGw9IiMxMDNjNGIiIHN0cm9rZT0iIzYzYTlhNSIgZD0iTTAgMGwyMyAtNSA3IDV2NjNoLTMweiIvPjxyZWN0IHdpZHRoPSIyMyIgaGVpZ2h0PSI2MSIgZmlsbD0idXJsKCNwKSIvPjxwYXRoIHN0cm9rZT0iI2ZmZGE5NCIgb3BhY2l0eT0iLjc0IiBkPSJNMyAxNGg1bTEgMTVoM20tOSA2aDMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQ2IDExNykiPjxwYXRoIGZpbGw9IiMxMDNjNGIiIHN0cm9rZT0iIzYzYTlhNSIgZD0iTTAgMGw3IC01IDcgNXY0MmgtMTR6Ii8+PHJlY3Qgd2lkdGg9IjciIGhlaWdodD0iNDAiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTVoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5OSAxMDMpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMTggLTUgNyA1djU2aC0yNXoiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iNTQiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTZoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3MiAxMjgpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMjMgLTUgNyA1djMxaC0zMHoiLz48cmVjdCB3aWR0aD0iMjMiIGhlaWdodD0iMjkiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTdoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk3IDEzNSkiPjxwYXRoIGZpbGw9IiMxMDNjNGIiIHN0cm9rZT0iIzYzYTlhNSIgZD0iTTAgMGwyMyAtNSA3IDV2MjRoLTMweiIvPjxyZWN0IHdpZHRoPSIyMyIgaGVpZ2h0PSIyMiIgZmlsbD0idXJsKCNwKSIvPjxwYXRoIHN0cm9rZT0iI2ZmZGE5NCIgb3BhY2l0eT0iLjc0IiBkPSJNMyAxOGg1bTEgMTVoM20tOSA2aDMiLz48L2c+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NmZGRiYyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTE3LDEyMikiPjxjaXJjbGUgcj0iMzIiLz48Y2lyY2xlIHI9IjI4IiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0tMTIgMzZMMCAwbDEyIDM2IiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgwKSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDIyLjUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNDUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNjcuNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSg5MCkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMTIuNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMzUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMTU3LjUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMTgwKSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDIwMi41KSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDIyNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyNDcuNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyNzApIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjkyLjUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMzE1KSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDMzNy41KSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjwvZz4KPHBhdGggZmlsbD0iIzBjMzQ0MCIgZD0iTTAgMTU1SDY0MFYyMDBIMHoiLz4KPHBhdGggZmlsbD0iIzEwNTE2MSIgZD0iTTAgMTY3SDY0MFYyMDBIMHoiLz4KPHBhdGggc3Ryb2tlPSIjOGNiZGIzIiBzdHJva2Utd2lkdGg9IjIiIGQ9Ik0xMDMgMTI4TDEwNCAxNjZNMTAyIDEyOFExNjIgMTg0IDI0NyAxMDdRMjc0IDEzNiAzODIgMTUxTTI0NyAxMDdMMjQ3IDE2NU03NyAxNTFIMzgzTTIxNSAxNTJMMjQ3IDEwNyAyNjYgMTUzIiBmaWxsPSJub25lIi8+CjxwYXRoIHN0cm9rZT0iI2ZmZDc4YSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMgNyIgZD0iTTUwIDE1NUg2MzUiLz4KPHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNODAgMTcwaDciLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNMTk3IDE3N2gyNiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC40MTAwMDAwMDAwMDAwMDAwMyIgZD0iTTMxNCAxODRoNDUiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNNDMxIDE5MWgyMiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNNTQ4IDE5OGg0MSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik0xMjUgMTc1aDE4Ii8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNMjQyIDE4MmgzNyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik0zNTkgMTg5aDE0Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNNDc2IDE5NmgzMyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC41MDUiIGQ9Ik01OTMgMTczaDEwIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjYiIGQ9Ik0xNzAgMTgwaDI5Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjY5NSIgZD0iTTI4NyAxODdoNDgiLz48cGF0aCBzdHJva2U9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuMjIiIGQ9Ik00MDQgMTk0aDI1Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjMxNSIgZD0iTTUyMSAxNzFoNDQiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNDEwMDAwMDAwMDAwMDAwMDMiIGQ9Ik05OCAxNzhoMjEiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNMjE1IDE4NWg0MCIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNMzMyIDE5MmgxNyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik00NDkgMTk5aDM2Ii8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNNTY2IDE3NmgxMyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik0xNDMgMTgzaDMyIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNMjYwIDE5MGg5Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjUwNSIgZD0iTTM3NyAxOTdoMjgiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNiIgZD0iTTQ5NCAxNzRoNDciLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNjk1IiBkPSJNNjExIDE4MWgyNCIvPjxwYXRoIHN0cm9rZT0iI2ZmZDk5MSIgb3BhY2l0eT0iMC4yMiIgZD0iTTE4OCAxODhoNDMiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNMzA1IDE5NWgyMCIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC40MTAwMDAwMDAwMDAwMDAwMyIgZD0iTTQyMiAxNzJoMzkiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNNTM5IDE3OWgxNiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNMTE2IDE4NmgzNSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik0yMzMgMTkzaDEyIi8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNMzUwIDE3MGgzMSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik00NjcgMTc3aDgiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNDEwMDAwMDAwMDAwMDAwMDMiIGQ9Ik01ODQgMTg0aDI3Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjUwNSIgZD0iTTE2MSAxOTFoNDYiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNiIgZD0iTTI3OCAxOThoMjMiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNjk1IiBkPSJNMzk1IDE3NWg0MiIvPjxwYXRoIHN0cm9rZT0iI2ZmZDk5MSIgb3BhY2l0eT0iMC4yMiIgZD0iTTUxMiAxODJoMTkiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNODkgMTg5aDM4Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNMjA2IDE5NmgxNSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC41MDUiIGQ9Ik0zMjMgMTczaDM0Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjYiIGQ9Ik00NDAgMTgwaDExIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjY5NSIgZD0iTTU1NyAxODdoMzAiLz48cGF0aCBzdHJva2U9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuMjIiIGQ9Ik0xMzQgMTk0aDciLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNMjUxIDE3MWgyNiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC40MTAwMDAwMDAwMDAwMDAwMyIgZD0iTTM2OCAxNzhoNDUiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNNDg1IDE4NWgyMiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNNjAyIDE5Mmg0MSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik0xNzkgMTk5aDE4Ii8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNMjk2IDE3NmgzNyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik00MTMgMTgzaDE0Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNNTMwIDE5MGgzMyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC41MDUiIGQ9Ik0xMDcgMTk3aDEwIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjYiIGQ9Ik0yMjQgMTc0aDI5Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjY5NSIgZD0iTTM0MSAxODFoNDgiLz48cGF0aCBzdHJva2U9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuMjIiIGQ9Ik00NTggMTg4aDI1Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjMxNSIgZD0iTTU3NSAxOTVoNDQiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNDEwMDAwMDAwMDAwMDAwMDMiIGQ9Ik0xNTIgMTcyaDIxIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjUwNSIgZD0iTTI2OSAxNzloNDAiLz4KPHBhdGggZmlsbD0iIzBjMzQ0MCIgZD0iTTQxMCAxNzVoNTJsLTExIDdoLTM1ek00MzIgMTQ2djI3aC0yMHpNNDM1IDE1NGwxNiAxOGgtMTZ6Ii8+CjwvZz48L3N2Zz4K) no-repeat right bottom;background-size:auto 100%;color:white;overflow:hidden;box-shadow:0 6px 14px #103d4110}
+.metrics{display:grid;grid-template-columns:1.35fr 1fr 1fr;position:relative;align-items:center;padding:30px 0;width:68%;background:linear-gradient(90deg,#0e3540 71%,#0e354000 100%)}.metric{padding:0 0 0 32px;border-left:1px solid #ffffff35}.metric:first-child{border:0}.metric strong{display:block;font-size:2.1rem;line-height:1.4;margin:4px 0}.metric strong b{font-size:1.03rem;font-weight:500;letter-spacing:0}.metric strong em{font-size:1.17rem;margin-right:7px;font-style:normal;font-weight:500}.metric span{color:#e0efee;font-size:.96rem}.metric small,.metric button{color:#b5d6d3;font-size:.875rem}.metric button{padding:0;min-height:0;color:#faddaa}.metric button:hover{color:white;background:none;text-decoration:underline}.metric:first-child strong{color:#88ead0}.metric:last-child strong{color:#ffdb94}
+.panel{background:white;border:1px solid var(--line);border-radius:15px;margin-top:24px;overflow:hidden;box-shadow:0 3px 8px #16445304}.controls{padding:19px 23px;gap:14px}.filters{gap:5px}.filters button,.tabs button{background:none;border:none;color:var(--muted);min-height:36px;padding:7px 13px;font-size:.92rem}.filters button.on,.tabs button.on,.filters button:hover,.tabs button:hover{color:#056855;background:#e3f5f0}.count{font-size:.84rem;opacity:.85}
+input,select,textarea{background:#fff;border:1px solid #cfdbde;padding:9px 12px;border-radius:8px;min-height:42px;width:100%;min-width:0;line-height:1.4}select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg width='15' height='12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m3 4 4.5 4.5L12 4' stroke='%23536d74' stroke-width='1.8' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}
+.search{position:relative;max-width:220px}.search input{padding-left:38px}.search .icon{position:absolute;left:12px;top:11px;color:#6a828b}.tools{gap:10px}.tools select,.tools input,.store select{font-size:.9rem}.tools select{width:auto}
+.r{display:grid;grid-template-columns:1.52fr .83fr .85fr 1.17fr 1.26fr .63fr 32px;align-items:center;gap:15px;text-align:left;padding:15px 27px;width:100%}.r.item{background:#fff;border:0;border-top:1px solid #e9efef;border-radius:0;font-size:1rem;white-space:normal;font-weight:400}.r.item:hover{background:#f5fbfa}.r.h{background:#f5f8f9;color:#526a74;font-size:.89rem;padding-block:11px;border-top:1px solid #e7edef}.item small{display:block;font-size:.85rem;margin-top:3px}.item strong{font-weight:650}.item>span,.unit>span{min-width:0;overflow-wrap:anywhere}.unit{display:flex;align-items:center;gap:13px}.facade{width:54px;height:54px;border-radius:10px;flex:none}.pill{display:inline-flex;align-items:center;gap:7px;color:#925616;background:#fff1d9;padding:4px 11px;border-radius:7px;font-size:.89rem;font-weight:600;white-space:nowrap}.s1{color:#3f50a4;background:#edf0ff}.s2{color:#00705b;background:#dff5eb}.s3{color:#55646b;background:#eef1f1}.hot,.item small.hot{color:#b2462a}.avatar{display:inline-flex;align-items:center;justify-content:center;background:#e9eef6;border-radius:50%;height:31px;width:31px;margin-right:6px;font-size:.86rem;color:#365374}.item .expand{display:flex;justify-content:flex-end;color:#698389}.empty{padding:50px 18px;text-align:center;color:var(--muted)}footer.row{justify-content:space-between;padding:21px 0 40px}footer button{font-size:.875rem}
+dialog{position:fixed;padding:0;border:0;width:min(650px,97%);margin:0 0 0 auto;max-width:100vw;max-height:100dvh;height:100dvh;color:inherit;box-shadow:-10px 0 40px #0c313429}dialog::backdrop{background:#0b273b68;backdrop-filter:blur(2px)}body:has(dialog[open]){overflow:hidden}.sheetTop{padding:20px 26px;background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}.sheetTop h2{overflow-wrap:anywhere;max-width:83%}.pad{padding:24px 26px}.space>*+*{margin-top:20px}.twins{display:grid;grid-template-columns:1fr 1fr;gap:15px}.label{display:block;font-size:.9rem;font-weight:600}.label input,.label select,.label textarea{font-weight:400;font-size:1rem;margin-top:6px}.wide{grid-column:1/-1}.warn{padding:12px 15px;border-radius:9px;background:#fff6e4;color:#79501d;font-size:.915rem}.soft{padding:16px 19px;border-radius:10px;background:#f1f7f6}.soft strong{color:#086c5e}.tabs{display:flex;gap:5px;border-block:1px solid var(--line);padding:9px 0;flex-wrap:wrap}.tabs button{padding:8px 11px}.checkline{display:flex;align-items:center;gap:13px;padding:13px 3px;border-bottom:1px solid #e7eeee}.ball{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#f1f4f5;color:#536c75;font-size:.87rem;flex-shrink:0}.checked{background:#ddf5eb;color:#087e62}.checkline button{margin-left:auto;min-height:36px;font-size:.88rem;padding:6px 12px}.checkline.next{font-weight:700}.end{justify-content:flex-end}.agree{display:flex;align-items:center;gap:9px;cursor:pointer}.agree input{width:18px;min-height:18px;accent-color:var(--green)}#toast{font-size:.95rem;color:white;padding:12px 21px;position:fixed;bottom:15px;left:50%;transform:translateX(-50%);box-shadow:0 3px 15px #0a212a22;border-radius:9px;background:#0e3540;max-width:94%;width:max-content;z-index:9}.error{color:var(--hot)}.copy{white-space:pre-wrap;line-height:1.8;background:#f5f8f8;border-radius:9px;padding:17px;overflow-wrap:anywhere}.pack{margin-top:14px}.poster{width:min(100%,340px);border-radius:10px;display:block;margin:15px auto}.report{display:grid;grid-template-columns:1fr 1fr;gap:20px}.report .panel{margin:0}.bar{height:8px;background:#eaf0ef;margin-top:7px;border-radius:9px;overflow:hidden}.bar i{display:block;background:#218777;height:100%;border-radius:9px}.ledger{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:12px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:.9rem;background:var(--dim)}.log{font-size:.93rem;padding:12px 0;border-bottom:1px solid var(--line)}.log small{display:block}details summary{cursor:pointer;font-weight:600}details[open] summary{margin-bottom:14px}
+@media(max-width:1120px){.r{grid-template-columns:1.5fr .78fr .72fr 1fr 1.15fr .66fr 19px;gap:10px;padding-inline:17px}.avatar{display:none}.metrics{width:73%}.metric{padding-left:20px}.head{gap:24px}nav.row{gap:8px}.filters button{padding-inline:9px}.banner{background-size:auto 90%}.controls{padding:16px}.unit{gap:8px}.facade{width:45px;height:50px}}
+@media(max-width:930px){.head{gap:5px;min-height:auto;padding:14px 0 0}nav.row{order:3;width:100%;justify-content:space-around;margin:4px 0 0}nav button{height:51px}.r.h{display:none}.r.item{grid-template-columns:1.4fr 1fr .9fr 1fr;padding:18px}.r .expand{display:none}.r .unit{grid-area:1/1/2/3}.r .status{grid-area:1/3/2/5;text-align:right}.r .by{text-align:right}.metric{padding-left:17px}.metrics{width:78%;background:linear-gradient(90deg,#0e3540 72%,#0e354042)}.metric strong{font-size:1.8rem}.banner{background-size:auto 78%;background-position:115% bottom}.report{grid-template-columns:1fr}.tools{width:100%}.search{max-width:none;flex:1}.title{margin:25px 0 17px}}
+@media(max-width:670px){.wrap{width:93%}.brand{font-size:1.25rem}.brand span{font-size:.7rem}.brand svg{width:31px}.store{gap:5px}.store select{padding-right:24px;background-position:right 4px center}.store svg{display:none}.store label select{padding-left:3px}.mark{font-size:.79rem}.head nav button{font-size:.93rem;gap:6px;padding-inline:3px}.title>div:first-child{display:block}.title{gap:8px}.title .btns{gap:5px}.title .btns button{padding:9px 10px}.date{font-size:.8rem}.date svg{display:none}h1{font-size:1.48rem}.banner{background-size:auto 142px;background-position:right -55px top}.metrics{grid-template-columns:1fr 1fr;width:100%;padding:0;background:none}.metric{padding:12px 0 14px 18px;background:#0e3540;border-top:1px solid #ffffff28}.metric:first-child{grid-column:1/-1;background:linear-gradient(90deg,#0e3540 0%,#0e3540e0 36%,transparent 77%);padding:17px 18px 14px}.metric strong{font-size:1.55rem;margin:0}.metric:first-child strong{font-size:2rem}.metric span{font-size:.88rem}.metric small,.metric button{font-size:.81rem}.metric strong b{font-size:.9rem}.panel{margin-top:17px}.filters{flex-wrap:nowrap;overflow-x:auto;gap:2px;width:100%;padding:4px 0}.filters button{padding:6px 9px;font-size:.89rem}.controls{padding:10px 13px 15px;gap:9px;display:block}.tools{margin-top:7px}.tools select{max-width:122px}.r.item{grid-template-columns:1fr 1fr;gap:12px;font-size:.96rem;padding:15px}.r .status{grid-area:1/2/2/3}.r .unit{grid-area:1/1/2/3;padding-right:90px}.r .task{grid-area:3/1/4/2}.r .by{grid-area:3/2/4/3}.r .expense{text-align:right}.r .duration,.r .expense{background:#f5f8f8;margin-right:-6px;padding:8px 11px;border-radius:6px 0 0 6px}.r .expense{margin:0 0 0 -6px;border-radius:0 6px 6px 0}.r .avatar{display:inline-flex}.pad,.sheetTop{padding:17px}.twins{gap:11px}.tabs button{padding:7px 8px;font-size:.9rem}.tabs{gap:1px}dialog{width:100%}footer.row{justify-content:center}.title .btns .export span{display:none}.sheetTop h2{font-size:1.12rem}.row{gap:9px}.r .unit .facade{height:47px;width:46px}.brand{gap:4px}}
+@media(max-width:385px){.brand span{display:none}.r .unit .facade{display:none}nav .icon{display:none}.date{display:none}.metric small{font-size:.79rem}.twins{grid-template-columns:1fr}.title .btns button{font-size:.88rem}}
+
+
+.bench{color:#086957;border-color:#b3d8d0;background:#edf9f6}#seconds{font-variant-numeric:tabular-nums;color:#087660}#labForm .label{font-size:.94rem}
+@media(max-width:720px){.title>.btns{width:100%}.title .btns .primary{margin-left:auto}.title .btns .export span{display:inline}.title>div:first-child{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;width:100%}.title{margin-top:16px;gap:11px}.title .btns button{padding:7px 10px}.title .btns .icon{width:17px}.head nav button{height:45px}.head{padding-top:9px}}
+@media(max-width:425px){.title .btns .export span{display:none}.title .btns .export{order:1}.title .btns .primary{order:2}.title .btns .bench{order:0}.title .btns{gap:8px}}</style></head>
+<body><header><div class="wrap row head">
+<div class="row brand"><svg width="38" height="40" viewBox="0 0 40 40" aria-hidden="true"><path fill="#087965" d="M2 14 20 3l18 11v8L20 11 9 18v10l11 6v6L2 31z"/><path fill="#163f48" d="m14 20 6-4 18 11v4l-14 8v-8l4-2z"/><path fill="#e19e45" d="M14 24l6 4v4l-6-4z"/></svg>地策<span>DICE</span></div>
+<nav class="row" aria-label="主要操作"></nav><div class="row store" id="store"></div></div></header>
+<main class="wrap"></main><footer class="wrap row"><span>地策再招租 · 公開示範 1.1　只用虛構資料，關閉分頁可能遺失</span><button data-a="help">資料與計算說明</button></footer>
+<dialog id="sheet" aria-labelledby="title"></dialog><div id="toast" role="status" hidden></div><script>
+'use strict';
+const steps=['退租點交','修繕確認','清潔驗收','現況拍攝','租金與素材核准'];
+const stages=['整備中','待上架','招租中','已起租'];
+const day=86400000;
+const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const shift=(n,d=today())=>new Date(Date.parse(d)+day*n).toISOString().slice(0,10);
+const validDate=d=>typeof d==='string'&&/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d))&&shift(0,d)===d;
+const days=(r,d=today())=>Math.max(0,Math.round((Date.parse(r.end||d)-Date.parse(r.start))/day));
+const cost=(r,d=today())=>Math.round(days(r,d)*r.base/30);
+const stage=r=>r.end?3:r.done<5?0:r.live?2:1;
+const urgent=(r,d=today())=>!r.end&&r.due<=d;
+const action=r=>r.end?'已結案':r.done<5?steps[r.done]:!r.live?'核對上架紀錄':!r.leads?'檢查刊登內容':!r.visits?'安排帶看':'追蹤看屋意願';
+const fmt=n=>Number(n).toLocaleString('zh-TW');
+function stats(rows,d=today()){
+ const open=rows.filter(r=>!r.end);
+ return {active:open.length,daily:Math.round(open.reduce((a,r)=>a+r.base,0)/30),accrued:open.reduce((a,r)=>a+cost(r,d),0),due:open.filter(r=>urgent(r,d)).length,late:open.filter(r=>r.due<d).length,days:open.reduce((a,r)=>a+days(r,d),0)};
+}
+function check(r,rows=[],d=today()){
+ if(!r.code?.trim()||!r.area?.trim()||!r.owner?.trim()||!r.type?.trim())return '請填寫物件代號、行政區、格局和負責人代號。';
+ if(rows.some(x=>x.id!==r.id&&!x.end&&x.code.trim().toUpperCase()===r.code.trim().toUpperCase()))return '工作區已有相同代號的空屋，請核對後再建。';
+ if(!validDate(r.start)||r.start>d||!validDate(r.due)||r.due<r.start)return '空置起日不得晚於今天，跟進日不得早於空置起日。';
+ if(![r.base,r.rent,r.fee,r.leads,r.visits,r.done].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=9999999)||!r.rent||r.done>5)return '請檢查租金、費用及計數，招租月租必須大於 0。';
+ if(r.live&&(!validDate(r.live)||r.live<r.start||r.live>d||!r.channel||r.done!==5))return '請先完成整備及核准，並核對上架管道與日期。';
+ if(r.visits>r.leads)return '已帶看組數不可超過詢問組數，同組複看只計一次。';
+ if(r.end&&(!r.live||!validDate(r.end)||r.end<r.live||r.end>d))return '新租起日須在本次上架日與今天之間。';
+ return '';
+}
+function edit(r,data){
+ const out={...r,...data};
+ const changed=['code','area','type','rent','fee','features'].some(k=>out[k]!==r[k]);
+ if(changed){out.done=Math.min(4,r.done);out.live='';out.channel=''}
+ return out;
+}
+function drafts(r,d=today()){
+ const title=`${r.area}｜${r.type}`;
+ const money=`月租 NT$${fmt(r.rent)}，管理費${r.fee?'另計 NT$'+fmt(r.fee)+'/月':'無另收'}`;
+ const marker='【模擬草稿・禁止刊登】\n';
+ const details=r.features?'屋況特色：'+r.features+'\n':'';
+ const ready=r.done===5&&!r.end;
+ return {portal:ready?marker+`${title}出租\n${money}。\n${details}歡迎預約看屋，請先確認可入住日期與完整租賃條件。`:null,
+ social:ready?marker+`在${r.area}找${r.type}嗎？\n${r.features?r.features+'。\n':''}${money}。\n想看看現場，請告訴我們方便的時段及預計入住日期。`:null,
+ owner:`【模擬回報・內部預覽】${d}\n${title}｜${stages[stage(r)]}\n自 ${r.start} 起，${r.end?'至 '+r.end:'至今'}空置 ${days(r,d)} 天。\n整備完成 ${r.done}/5 項，${r.live?'本次上架 '+r.live:'目前無有效上架紀錄'}。\n本次換租累計 ${r.leads} 組詢問、${r.visits} 組看屋。${r.end?'\n新租起日 '+r.end+'，已登記下架。':'\n下一步：'+r.due+' 前'+action(r)+'。'}`};
+}
+function seed(d=today()){
+ return [
+ ['美術館 A3','鼓山區','兩房一廳',18000,22800,1500,14,5,10,9,3,-1,'小林','獨立陽台、附洗衣機','591'],
+ ['光華寓所 B2','苓雅區','一房一廳',13500,16800,800,9,2,0,0,0,0,'阿哲','獨立廚房、附冷氣',''],
+ ['河畔小築 C5','前金區','獨立套房',9600,12500,0,7,5,0,0,0,0,'小文','附書桌、獨立洗衣機',''],
+ ['博愛綠園 A6','左營區','三房兩廳',21600,26800,1800,6,5,3,6,1,1,'小林','雙衛浴、廚房有對外窗','社群'],
+ ['文化樹屋 A1','鳳山區','兩房一廳',14700,18300,1200,4,3,0,0,0,2,'小文','獨立廚房、前後陽台',''],
+ ['晴川公寓 D3','三民區','獨立套房',10500,13200,500,2,1,0,0,0,1,'阿哲','附衣櫃與冰箱',''],
+ ['星光大樓 E2','前鎮區','兩房一廳',15000,19800,1000,16,5,13,10,4,-4,'阿哲','附陽台、電梯','591']
+ ].map(([code,area,type,base,rent,fee,age,done,posted,leads,visits,due,owner,features,channel],id)=>({id:'demo'+id,code,area,type,base,rent,fee,start:shift(-age,d),done,live:posted?shift(-posted,d):'',leads,visits,due:shift(due,d),owner,features,channel,end:id===6?shift(-4,d):'',log:[]}));
+}
+const csvCell=value=>{
+ let s=String(value??'');
+ if(/^[\s\u0000-\u001f]*[=+\-@＝＋－＠]/u.test(s))s="'"+s;
+ return '"'+s.replaceAll('"','""')+'"';
+};
+function exportRows(rows,d=today()){
+ return '\ufeff'+[['模擬物件','行政區','格局','經手代號','狀態','空置起日','空置天數','每月包租支出','空置期包租支出估算','招租月租','另收管理費','已完成項目數','本次上架日','管道','累計詢問組','累計帶看組','下一步','跟進日','新租起日','計算日'],...rows.map(r=>[r.code,r.area,r.type,r.owner,stages[stage(r)],r.start,days(r,d),r.base,cost(r,d),r.rent,r.fee,r.done,r.live,r.channel,r.leads,r.visits,action(r),r.end?'':r.due,r.end,d])].map(a=>a.map(csvCell).join(',')).join('\r\n');
+}
+if(typeof module!=='undefined')module.exports={shift,days,stats,check,edit,stage,action,cost,drafts,seed,exportRows};
+
+'use strict';
+const $=s=>document.querySelector(s),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icons={grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',station:'M3 10l2-7h14l2 7m-18 0a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 13v8h14v-8M9 21v-6h5v6',photo:'M3 4h18v16H3zM4 18l5-5 3 3 4-5 5 6M7 8h2v2H7z',graph:'M4 3v18h17M9 16v-4m5 4V5m5 11V9',plus:'M12 5v14M5 12h14',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',calendar:'M4 5h16v16H4zM8 3v5m8-5v5M4 10h16',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6',more:'M9 5l7 7-7 7',close:'M6 6l12 12M6 18 18 6',ok:'M4 12l5 5L20 6',copy:'M8 8h13v13H8zM4 16H3V3h13v1',pencil:'M3 16 16 3l5 5L8 21H3zM13 6l5 5',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l3 2'};
+const icon=k=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[k]}"/></svg>`;
+const opts=(items,active)=>items.map((n,i)=>`<option value="${i}" ${+active===i?'selected':''}>${esc(n)}</option>`).join('');
+const pill=r=>`<span class="pill s${stage(r)}">${stages[stage(r)]}</span>`;
+const btn=(a,t,style='',i='')=>`<button type="button" data-a="${a}" class="${style}">${i?icon(i):''}${t}</button>`;
+const places=['高雄示範店','測試店 A','測試店 B'],pages=['空屋總覽','招租素材','營運報表'];
+const main=$('main'),sheet=$('#sheet'),store=$('#store');
+let shop=0,page=0,filter=-1,sort=0,q='',t,rows=[],volatile=false,lastRaw=null,focusId=null,mediaId='',kind=0,version=0;
+const key=()=>`dice.relet.demo.v11.${shop}`;
+const memory={};
+function load(){
+ try{
+  lastRaw=sessionStorage.getItem(key());
+  rows=lastRaw===null?(shop===0?seed():[]):JSON.parse(lastRaw);
+  if(!Array.isArray(rows))throw Error();
+  if(lastRaw===null){lastRaw=JSON.stringify(rows);sessionStorage.setItem(key(),lastRaw)}
+  volatile=false;
+ }catch{volatile=true;rows=memory[shop]??(shop===0?seed():[])}
+}
+function save(list){
+ if(volatile){memory[shop]=list;rows=list;return true}
+ try{
+  if(sessionStorage.getItem(key())!==lastRaw){sheet.close();load();render();notify('另一分頁已更新，請重新確認再儲存。');return false}
+  const data=JSON.stringify(list);sessionStorage.setItem(key(),data);lastRaw=data;rows=list;return true;
+ }catch{alert('未能儲存。請確認瀏覽器儲存空間，或匯出清單備份。');return false}
+}
+function notify(msg){const el=$('#toast');el.textContent=msg;el.hidden=false;clearTimeout(t);t=setTimeout(()=>el.hidden=true,3500)}
+const at=id=>rows.find(r=>r.id===id);
+const current=()=>at(focusId);
+function change(r,label,after='detail'){
+ const err=check(r,rows);
+ if(err){if(sheet.querySelector('#err'))sheet.querySelector('#err').textContent=err;else alert(err);return}
+ const prev=at(r.id);
+ r={...r,log:[{time:new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}),label},...r.log]};
+ if(!save(prev?rows.map(x=>x.id===r.id?r:x):[r,...rows]))return;
+ focusId=r.id;mediaId=r.id;
+ if(!prev){q='';filter=-1}
+ render();
+ if(after==='close'){sheet.close();notify(label)}else detail(after==='marketing'?1:0);
+}
+function facade(i){
+ const [bg,sky,wall,side,window]=[['#cce6e6','#ffd889','#fffbed','#83b8b7','#316674'],['#f7ddc7','#fff5d6','#f4ae80','#b87150','#654e4b'],['#d9e1f6','#fff6d9','#fffcf2','#9aabcf','#506792'],['#dbe9cd','#ffdeb0','#e0bc85','#a0885d','#3d6b63'],['#f4dfda','#fffcda','#faf3df','#d79480','#8b5254'],['#dce5eb','#f8e9ba','#bbd4dc','#7194a3','#345264']][i%6];
+ const hi=12+(i%3)*4;
+ return `<svg class="facade" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="${bg}"/><circle cx="45" cy="14" r="8" fill="${sky}"/><path fill="${side}" d="M5 61V${hi+10}l23-6v47zM34 ${hi}l16 8v42H34z"/><path fill="${wall}" d="M14 62V${hi+6}l22-7v63z"/><path d="M12 ${hi+6}l24-8 16 8" stroke="${window}" fill="none" stroke-width="2"/>${[0,1,2,3].map(j=>`<path fill="${window}" d="M17 ${hi+10+j*10}l6-2v6l-6 1zM26 ${hi+7+j*10}l6-2v6l-6 1zM39 ${hi+6+j*10}l7 3v5l-7-3z"/>`).join('')}<path fill="#2f7666" d="M0 60v-8a7 7 0 1 1 14 0v8m28 0a9 9 0 0 1 4-10 7 7 0 1 1 14-4v14z"/></svg>`;
+}
+const dueText=r=>r.end?'起租 '+r.end.slice(5):r.due<today()?`逾期 ${days({start:r.due})} 天`:r.due===today()?'今天到期':r.due.slice(5).replace('-','/')+' 前';
+function render(){
+ version++;
+ $('nav').innerHTML=pages.map((x,i)=>btn('page:'+i,x,page===i?'on':'',['grid','photo','graph'][i])).join('');
+ store.innerHTML=`<span class="mark">公開示範</span><label>${icon('station')}<select id="shop" aria-label="切換示範店">${opts(places,shop)}</select></label>`;
+ const date=today().replaceAll('-',' / ');
+ main.innerHTML=`<div class="title row between"><div class="row"><h1>${pages[page]}</h1><span class="date">${icon('calendar')}${date}</span></div><div class="row btns">${btn("lab","同案計時","bench","clock")}${page===1?'':`<button data-a="csv" class="export" aria-label="匯出全店 CSV">${icon('download')}<span>匯出 CSV</span></button>`}${btn('new','新增空屋','primary','plus')}</div></div>${volatile?'<p class="warn">無法存取分頁儲存，變更僅在此分頁暫存。</p>':''}<section id="view"></section>`;
+ if(page===0)home();if(page===1)materials();if(page===2)report();
+}
+function home(){
+ const m=stats(rows);
+ $('#view').innerHTML=`<section class="banner"><div class="metrics">
+ <div class="metric"><span>每日包租支出估算</span><strong class="money"><em>NT$</em>${fmt(m.daily)}</strong><small>空置期間累計 $${fmt(m.accrued)}</small></div>
+ <div class="metric"><span>空置物件</span><strong>${m.active} <b>戶</b></strong><small>${m.active?'平均空置 '+Number((m.days/m.active).toFixed(1))+' 天':'尚無空屋'}</small></div>
+ <div class="metric"><span>今日待跟進</span><strong>${m.due} <b>戶</b></strong>${btn('filter:4',m.late?'含 '+m.late+' 戶逾期':'查看到期物件','plain')}</div></div></section>
+ <div class="panel"><div class="row between controls"><div class="row filters" id="filters"></div>
+ <div class="row tools"><label class="search">${icon('search')}<input type="search" id="q" value="${esc(q)}" aria-label="搜尋物件、區域、負責人" placeholder="搜尋物件、區域、負責人"></label>
+ <select id="sort" aria-label="物件排序">${opts(['空置最久','支出最高','到期優先','最近空置'],sort)}</select></div></div><div id="list"></div></div>`;
+ list();
+}
+const matches=(r,i)=>i===-1?!r.end:i===4?urgent(r):stage(r)===i;
+function list(){
+ $('#filters').innerHTML=[-1,0,1,2,3,4].filter(i=>i!==4||filter===4).map(i=>btn('filter:'+i,`${i===-1?'全部空屋':i===4?'到期':stages[i]} <span class="count">${rows.filter(r=>matches(r,i)).length}</span>`,filter===i?'on':'')).join('');
+ const found=rows.filter(r=>matches(r,filter)&&[r.area,r.code,r.owner,r.type].join('').toLowerCase().includes(q.trim().toLowerCase()));
+ found.sort([(a,b)=>days(b)-days(a),(a,b)=>cost(b)-cost(a),(a,b)=>a.due.localeCompare(b.due),(a,b)=>b.start.localeCompare(a.start)][sort]);
+ $('#list').innerHTML=`<div class="r h"><span>物件 / 格局</span><span>目前狀態</span><span>空置天數</span><span>累計支出估算</span><span>下一步 / 期限</span><span>負責人</span><span></span></div>`+
+ (found.map(r=>`<button class="r item" data-a="open:${r.id}"><span class="unit">${facade(r.id.startsWith('demo')?+r.id[4]:r.code.length)}<span><strong>${esc(r.code)}</strong><small>${esc(r.area)} · ${esc(r.type)}</small></span></span><span class="status">${pill(r)}</span><span class="duration"><strong class="${days(r)>=10&&!r.end?'hot':''}">${days(r)} 天</strong><small>${r.start.slice(5).replace('-','/')} 空置</small></span><span class="expense"><strong class="money">$${fmt(cost(r))}</strong><small>每日 $${fmt(Math.round(r.base/30))}</small></span><span class="task">${action(r)}<small class="${urgent(r)?'hot':''}">${dueText(r)}</small></span><span class="by"><span class="avatar">${esc(r.owner.slice(-1))}</span>${esc(r.owner)}</span><span class="expand">${icon('more')}</span></button>`).join('')||`<div class="empty">${rows.length?'沒有符合條件的物件':'本店目前沒有測試物件'}<br><br>${rows.length?btn('clear','顯示全部空屋'):btn('new','新增第一戶','primary')}</div>`);
+}
+function show(title,html){
+ sheet.innerHTML=`<div class="sheetTop row between"><h2 id="title">${esc(title)}</h2><button type="button" class="plain" data-a="x" aria-label="關閉">${icon('close')}</button></div><div class="pad space">${html}</div>`;
+ if(!sheet.open)sheet.showModal();sheet.scrollTop=0;
+}
+const field=(title,name,val,type='text',attrs='')=>`<label class="label">${title}<input required name="${name}" value="${esc(val)}" type="${type}" ${attrs}></label>`;
+const price=(title,k,n)=>field(title,k,n,'number',`min="${k==='rent'?1:0}" max="9999999" step="1"`);
+const dateField=(title,k,v,min='',max='')=>field(title,k,v,'date',`min="${min||'2000-01-01'}" max="${max||'2099-12-31'}"`);
+const err='<div id="err" class="error" role="alert"></div>';
+const submit=(label)=>`<button class="primary" type="submit">${label}</button>`;
+function editor(r){
+ const isEdit=!!r;
+ r=r||{start:today(),due:today(),area:'',rent:'',base:'',fee:0};
+ show(isEdit?'編輯空屋':'新增空屋',`<p class="warn">限虛構案例。以物件和人員代號操作，請勿輸入門牌、姓名及聯絡資訊。</p>
+ <form id="editor" class="space"><div class="twins">
+ ${field('物件代號','code',r.code,'text','maxlength="18" placeholder="例：河岸 A2"')}
+ ${field('負責人代號','owner',r.owner,'text','maxlength="6" placeholder="例：小安"')}
+ ${field('行政區','area',r.area,'text','maxlength="12" placeholder="例：左營區"')}
+ ${field('格局','type',r.type,'text','maxlength="14" placeholder="例：兩房一廳"')}
+ ${dateField('空置起日','start',r.start,'',today())}${dateField('下次跟進日','due',r.due)}
+ ${price('每月付屋主包租金（元）','base',r.base)}${price('招租月租（元）','rent',r.rent)}
+ ${price('另收管理費（元／月）','fee',r.fee)}
+ <label class="label wide">招租特色（選填）<textarea name="features" maxlength="120" rows="2" placeholder="僅填已確認的屋況和設備">${esc(r.features)}</textarea></label></div>
+ <p class="note">包租支出按每月 30 天估算。未承擔固定租金時填 0。${isEdit?'調整物件資訊或對外費用後須重新核稿，原上架紀錄將轉為歷史。':''}</p>${err}<div class="row end">${btn(isEdit?'back':'x','取消')}${submit('儲存物件')}</div></form>`);
+ $('#editor').onsubmit=e=>{
+  e.preventDefault();const data=Object.fromEntries(new FormData(e.target));for(const k in data)data[k]=data[k].trim();for(const k of ['base','rent','fee'])data[k]=Number(data[k]);
+  const next=isEdit?edit(r,data):{...data,id:crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-'),done:0,live:'',channel:'',leads:0,visits:0,end:'',log:[]};
+  const changes=isEdit?Object.keys(data).filter(k=>data[k]!==r[k]).map(k=>({code:'物件代號',area:'區域',owner:'負責人',rent:'月租',base:'包租金',fee:'管理費',start:'起日',type:'格局',features:'特色',due:'期限'})[k]+` ${r[k]} 改為 ${data[k]}`).join('、'):'';
+  change(next,isEdit?(changes||'核對物件資料')+(r.done>next.done?'，已撤銷舊核准'+(r.live?`（${r.channel} ${r.live} 舊稿須人工處理）`:''):''):'新增測試物件');
+ };
+}
+function detail(tab=0){
+ const r=current();if(!r)return;
+ const info=`<div class="row between"><div>${pill(r)}　${esc(r.area)} · ${esc(r.type)}</div>${r.end?'':btn('edit','編輯','plain','pencil')}</div>
+ <div class="soft"><strong>${days(r)} 天空置　｜　估計支出 NT$${fmt(cost(r))}</strong><p class="note">每月包租金 $${fmt(r.base)}　招租 $${fmt(r.rent)}　另收管理費 $${fmt(r.fee)}</p></div>
+ <div class="tabs">${['工作進度','招租素材','屋主回報','異動紀錄'].map((x,i)=>btn('tab:'+i,x,i===tab?'on':'')).join('')}</div>`;
+ let content='';
+ if(tab===0){
+  content=r.end?`<p>新租約自 ${r.end} 起租，已登記完成下架。</p>${btn('reopen','撤銷結案')}`:
+   `<div class="row between"><h3>整備進度　${r.done} / 5</h3>${r.done?btn('undo','退回上一步','plain'):''}</div>
+   <div>${steps.map((v,i)=>`<div class="checkline ${i===r.done?'next':''}"><span class="ball ${i<r.done?'checked':''}">${i<r.done?icon('ok'):i+1}</span>${v}${i===r.done?btn('step',i===4?'核對並核准':'標記完成','primary'):''}</div>`).join('')}</div>
+   ${r.done<5?`<p class="note">先完成整備，再依核准內容生成文案與圖卡。若有舊版上架，請人工檢查。</p>`:''}
+   ${r.done===5?`<div class="row between"><strong>${r.live?esc(r.channel)+' · '+r.live+' 上架':'尚未登記上架'}</strong>${btn('tab:1','查看招租素材','primary','photo')}</div>`:''}
+   ${r.done===5&&!r.live?`<form id="live" class="space"><div class="twins"><label class="label">模擬管道<select name="channel"><option>591</option><option>社群</option><option>自有網站</option><option>其他</option></select></label>${dateField('模擬上架日','live',today(),r.start,today())}</div>${submit('登記模擬上架')}<p class="note">僅記錄演練，不會送出廣告。改稿前若有舊版，請先檢查下架。</p></form>`:''}
+   <form class="space" id="tracking"><h3>${action(r)}　<small>${dueText(r)}</small></h3><div class="twins">
+   ${r.live?price('本次累計詢問組數','leads',r.leads)+price('本次累計帶看組數','visits',r.visits):''}
+   ${field('負責人代號','owner',r.owner,'text','maxlength="6"')}${dateField('下次跟進日','due',r.due,r.start)}
+   </div><label class="label">交接備註（限虛構內容）<input name="memo" maxlength="100" placeholder="例：等清潔人員確認時段，勿填個資"></label>
+   ${submit('儲存跟進')}</form>
+   ${r.live?`<details><summary>新租起租與下架</summary><form class="space" id="finish">${dateField('實際起租日（未到起日先保留）','end',today(),r.live,today())}<label class="agree"><input type="checkbox" required>已核對新租起日，並完成各管道模擬下架</label>${submit('完成結案')}</form></details>`:''}
+   ${err}<div class="row between">${btn('del','刪除測試物件','danger plain')}${btn('tab:2','預覽屋主回報')}</div>`;
+ }
+ if(tab===1)content=creative(r);
+ if(tab===2)content=copyBlock(drafts(r).owner,'owner')+`<p class="note">報告排除內部包租金、負責人代號與交接備註。只供本機複製，不會發訊息。</p>`;
+ if(tab===3)content=r.log.length?r.log.map(x=>`<div class="log"><small>${esc(x.time)}</small>${esc(x.label)}</div>`).join(''):'<p class="note">此為起始資料，尚未記錄異動。</p>';
+ show(r.code,info+content);
+ if(tab===1&&kind===2&&stage(r)>0&&!r.end)poster(r);
+ if($('#tracking'))$('#tracking').onsubmit=e=>{
+  e.preventDefault();let data=Object.fromEntries(new FormData(e.target));let {owner,due,memo}=data;
+  let next={...r,owner:owner.trim(),due,leads:r.live?+data.leads:r.leads,visits:r.live?+data.visits:r.visits};
+  change(next,`${next.owner} 跟進至 ${due}，詢問 ${next.leads} 組、已看 ${next.visits} 組。${memo}`,'close')
+ };
+ if($('#live'))$('#live').onsubmit=e=>{
+  e.preventDefault();const data=Object.fromEntries(new FormData(e.target));change({...r,...data},`${data.channel} 模擬上架，日期 ${data.live}`)
+ };
+ if($('#finish'))$('#finish').onsubmit=e=>{
+  e.preventDefault();const end=new FormData(e.target).get('end');change({...r,end},`${end} 起租並登記下架`,'close')
+ };
+}
+function copyBlock(txt,k){
+ return `<div class="space"><div class="copy" id="copyText">${esc(txt)}</div>${btn('copy:'+k,'複製'+(k==='owner'?'回報':'草稿'),'','copy')}<p class="note" id="copied" role="status"></p></div>`;
+}
+function creative(r){
+ if(!r||r.end||r.done<5)return `<div class="warn">${r?.end?'物件已結案，停止產出。':`尚未完成「${esc(r?action(r):'整備')}」，請先核對屋況與租金。`}</div>${r&&!r.end?btn('open:'+r.id,'處理整備'):''}`;
+ const draft=drafts(r);
+ return `<div class="space"><div class="row filters">${['租屋平台','社群貼文','直式圖卡'].map((x,i)=>btn('kind:'+i,x,i===kind?'on':'')).join('')}</div>
+ ${kind===2?`<div><canvas width="1080" height="1350" class="poster" id="poster" aria-label="招租圖卡預覽"></canvas>${btn('png','下載模擬圖卡','primary','download')}</div>`:copyBlock(kind?draft.social:draft.portal,'ad')}
+ <p class="note">依本版已核對欄位套版。招租前仍須人工確認內容、揭露事項與刊登授權。</p></div>`;
+}
+function poster(r){
+ const target=(sheet.open?sheet:main).querySelector('#poster');
+ if(!target)return;
+ const ctx=target.getContext('2d');
+ const rect=(x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(x,y,w,h)};
+ function line(text,x,y,size,color='#fbfdfc',width=920){
+  ctx.fillStyle=color;ctx.font=`bold ${size}px "Microsoft JhengHei",sans-serif`;ctx.fillText(text,x,y,width);
+ }
+ rect(0,0,1080,1350,'#0e3540');line('地策    D I C E      /      招租預覽',78,119,37,'#90daca');
+ line(r.area,72,290,91);line(r.type,72,423,96);line('NT$ '+fmt(r.rent)+'  / 月',70,595,94,'#ffda94');
+ line(r.fee?'管理費另計 NT$'+fmt(r.fee)+'／月':'管理費無另收',77,687,41);line('歡迎預約看屋',78,805,57,'#99e4ce');
+ const img=new Image();img.onload=()=>{ctx.drawImage(img,0,895,1080,350);target.dataset.ready='yes'};img.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MjAgMjAwIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0ibmlnaHQiIHgxPSIwIiB5MT0iLjQiIHgyPSIuOTIiIHkyPSIuOTUiPjxzdG9wIHN0b3AtY29sb3I9IiMwZTM1NDAiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiMxNzY2NzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2YWIzYTkiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImZhZGUiPjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIiBzdG9wLW9wYWNpdHk9IjAiLz48c3RvcCBvZmZzZXQ9Ii40IiBzdG9wLWNvbG9yPSJ3aGl0ZSIvPjwvbGluZWFyR3JhZGllbnQ+PG1hc2sgaWQ9Im0iPjxyZWN0IHdpZHRoPSI2MjAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI2ZhZGUpIi8+PC9tYXNrPgo8cGF0dGVybiB3aWR0aD0iOCIgaGVpZ2h0PSI3IiBpZD0icCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHJlY3Qgd2lkdGg9IjQiIGhlaWdodD0iMS42IiB4PSIxIiB5PSIyIiBmaWxsPSIjNzljNWJkIiBvcGFjaXR5PSIuNTUiLz48L3BhdHRlcm4+CjxwYXR0ZXJuIHdpZHRoPSI1IiBoZWlnaHQ9IjUiIGlkPSJxIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cmVjdCB3aWR0aD0iMSIgaGVpZ2h0PSIzIiB4PSIxIiBmaWxsPSIjOGNjZmJlIiBvcGFjaXR5PSIuNSIvPjwvcGF0dGVybj48L2RlZnM+CjxnIG1hc2s9InVybCgjbSkiPjxyZWN0IHdpZHRoPSI2MjAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI25pZ2h0KSIvPgo8Y2lyY2xlIGN4PSI0NjkiIGN5PSI3OCIgcj0iNTEiIGZpbGw9IiM5Y2U4YmQiIG9wYWNpdHk9Ii4xMiIvPjxjaXJjbGUgY3g9IjQ2OSIgY3k9Ijc4IiByPSIzOSIgZmlsbD0iI2ZmZGI5NCIvPgo8ZyBzdHJva2U9IiNiOWUxY2UiIHN0cm9rZS13aWR0aD0iMS4zIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik00MDggMzRxNCAtMiA5IDNxMyAtNiA5IC02TTUxNiA1MXE1IC0yIDggMnEyIC01IDcgLTVNMzEyIDU2cTQgLTEgNyAzcTMgLTQgNiAtNCIvPjxwYXRoIG9wYWNpdHk9Ii41IiBkPSJNMTM0IDgyaDExOW0tNzQgLThoMzZtNTUgLTM0aDMybS01MSA3aDI3bTI1MiAtMTZoOTlNNDc5IDg5aDEwNW0tMzIgLThoNDYiLz48L2c+CjxwYXRoIGZpbGw9IiM0Zjk5OWIiIGQ9Ik00NSAxMzhRMTEwIDkzIDE1MSAxMTVMMjQ2IDc3IDI5MCA5OSAzMTAgODkgMzI3IDk5IDM3MSA4MyA0MjYgMTE0IDQ4OSA5MSA1MjMgMTA4IDYwNSA2OSA2NDEgOThWMTc2SDBaIi8+CjxwYXRoIGZpbGw9IiMyYzdkODQiIGQ9Ik0wIDEyM0wxMDMgODggMTcyIDEyNyAyMTkgMTAyIDI0NiAxMTggMzAxIDk2IDMzNyAxMTUgNDQ3IDk5IDUyNiAxMjkgNjE3IDkxIDY0NCAxMzZWMTY3SDBaIi8+CjxnIGZpbGw9IiMyMTYxNmUiPjxyZWN0IHg9Ijg4IiB5PSI5MiIgd2lkdGg9IjkiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIxMDQiIHk9IjExMSIgd2lkdGg9IjE1IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMTIwIiB5PSI5NCIgd2lkdGg9IjIxIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMTM2IiB5PSIxMTMiIHdpZHRoPSIxMCIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjE1MiIgeT0iOTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjE2OCIgeT0iMTE1IiB3aWR0aD0iMjIiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIxODQiIHk9Ijk4IiB3aWR0aD0iMTEiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIyMDAiIHk9IjExNyIgd2lkdGg9IjE3IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMjE2IiB5PSIxMDAiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjIzMiIgeT0iMTE5IiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIyNDgiIHk9IjEwMiIgd2lkdGg9IjE4IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMjY0IiB5PSIxMjEiIHdpZHRoPSIyNCIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjI4MCIgeT0iMTA0IiB3aWR0aD0iMTMiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIyOTYiIHk9IjEyMyIgd2lkdGg9IjE5IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMzEyIiB5PSIxMDYiIHdpZHRoPSIyNSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjMyOCIgeT0iMTI1IiB3aWR0aD0iMTQiIGhlaWdodD0iNzUiLz48cmVjdCB4PSIzNDQiIHk9IjEwOCIgd2lkdGg9IjIwIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMzYwIiB5PSIxMjciIHdpZHRoPSI5IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iMzc2IiB5PSIxMTAiIHdpZHRoPSIxNSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjM5MiIgeT0iOTMiIHdpZHRoPSIyMSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjQwOCIgeT0iMTEyIiB3aWR0aD0iMTAiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI0MjQiIHk9Ijk1IiB3aWR0aD0iMTYiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI0NDAiIHk9IjExNCIgd2lkdGg9IjIyIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNDU2IiB5PSI5NyIgd2lkdGg9IjExIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNDcyIiB5PSIxMTYiIHdpZHRoPSIxNyIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjQ4OCIgeT0iOTkiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjUwNCIgeT0iMTE4IiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI1MjAiIHk9IjEwMSIgd2lkdGg9IjE4IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNTM2IiB5PSIxMjAiIHdpZHRoPSIyNCIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjU1MiIgeT0iMTAzIiB3aWR0aD0iMTMiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI1NjgiIHk9IjEyMiIgd2lkdGg9IjE5IiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNTg0IiB5PSIxMDUiIHdpZHRoPSIyNSIgaGVpZ2h0PSI3NSIvPjxyZWN0IHg9IjYwMCIgeT0iMTI0IiB3aWR0aD0iMTQiIGhlaWdodD0iNzUiLz48cmVjdCB4PSI2MTYiIHk9IjEwNyIgd2lkdGg9IjIwIiBoZWlnaHQ9Ijc1Ii8+PHJlY3QgeD0iNjMyIiB5PSIxMjYiIHdpZHRoPSI5IiBoZWlnaHQ9Ijc1Ii8+PC9nPgo8ZyBmaWxsPSIjMTY0ODU3IiBzdHJva2U9IiM3Y2JiYWQiIHN0cm9rZS13aWR0aD0iLjgiPjxwYXRoIGQ9Ik0zNDggMTU5VjgwaDEzVjUwaDdWMzBoMTlWNTBoN1Y4MGgxNHY3OWgtMTl2LTM2bC0xMS0xMy0xMSAxM3YzNnoiLz48cGF0aCBkPSJNMzc4IDMwVjVtLTQgMjNWMTdNMzYxIDgwdjc4bTMzIDBWODBNMzY4IDMwdjc4bDEwLTggOSA4VjMwIiBmaWxsPSJub25lIi8+PHBhdGggZmlsbD0idXJsKCNxKSIgZD0iTTM0OSA4MmgxN3Y3NGgtMTd6TTM4OSA4MmgxOXY3NGgtMTl6TTM2OSAzM2gxN3Y2NmgtMTd6Ii8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjggMTAwKSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDI5IC01IDcgNXY1OWgtMzZ6Ii8+PHJlY3Qgd2lkdGg9IjI5IiBoZWlnaHQ9IjU3IiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDhoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI5NiAxMTEpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMTggLTUgNyA1djQ4aC0yNXoiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iNDYiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgOWg1bTEgMTVoM20tOSA2aDMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzIzIDg5KSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDExIC01IDcgNXY3MGgtMTh6Ii8+PHJlY3Qgd2lkdGg9IjExIiBoZWlnaHQ9IjY4IiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDEwaDVtMSAxNWgzbS05IDZoMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MTcgMTAxKSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDIxIC01IDcgNXY1OGgtMjh6Ii8+PHJlY3Qgd2lkdGg9IjIxIiBoZWlnaHQ9IjU2IiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDExaDVtMSAxNWgzbS05IDZoMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NTIgMTI0KSI+PHBhdGggZmlsbD0iIzEwM2M0YiIgc3Ryb2tlPSIjNjNhOWE1IiBkPSJNMCAwbDE1IC01IDcgNXYzNWgtMjJ6Ii8+PHJlY3Qgd2lkdGg9IjE1IiBoZWlnaHQ9IjMzIiBmaWxsPSJ1cmwoI3ApIi8+PHBhdGggc3Ryb2tlPSIjZmZkYTk0IiBvcGFjaXR5PSIuNzQiIGQ9Ik0zIDEyaDVtMSAxNWgzbS05IDZoMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjQgNjcpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMjUgLTUgNyA1djkyaC0zMnoiLz48cmVjdCB3aWR0aD0iMjUiIGhlaWdodD0iOTAiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTNoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU5MCA5NikiPjxwYXRoIGZpbGw9IiMxMDNjNGIiIHN0cm9rZT0iIzYzYTlhNSIgZD0iTTAgMGwyMyAtNSA3IDV2NjNoLTMweiIvPjxyZWN0IHdpZHRoPSIyMyIgaGVpZ2h0PSI2MSIgZmlsbD0idXJsKCNwKSIvPjxwYXRoIHN0cm9rZT0iI2ZmZGE5NCIgb3BhY2l0eT0iLjc0IiBkPSJNMyAxNGg1bTEgMTVoM20tOSA2aDMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQ2IDExNykiPjxwYXRoIGZpbGw9IiMxMDNjNGIiIHN0cm9rZT0iIzYzYTlhNSIgZD0iTTAgMGw3IC01IDcgNXY0MmgtMTR6Ii8+PHJlY3Qgd2lkdGg9IjciIGhlaWdodD0iNDAiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTVoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5OSAxMDMpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMTggLTUgNyA1djU2aC0yNXoiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iNTQiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTZoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3MiAxMjgpIj48cGF0aCBmaWxsPSIjMTAzYzRiIiBzdHJva2U9IiM2M2E5YTUiIGQ9Ik0wIDBsMjMgLTUgNyA1djMxaC0zMHoiLz48cmVjdCB3aWR0aD0iMjMiIGhlaWdodD0iMjkiIGZpbGw9InVybCgjcCkiLz48cGF0aCBzdHJva2U9IiNmZmRhOTQiIG9wYWNpdHk9Ii43NCIgZD0iTTMgMTdoNW0xIDE1aDNtLTkgNmgzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk3IDEzNSkiPjxwYXRoIGZpbGw9IiMxMDNjNGIiIHN0cm9rZT0iIzYzYTlhNSIgZD0iTTAgMGwyMyAtNSA3IDV2MjRoLTMweiIvPjxyZWN0IHdpZHRoPSIyMyIgaGVpZ2h0PSIyMiIgZmlsbD0idXJsKCNwKSIvPjxwYXRoIHN0cm9rZT0iI2ZmZGE5NCIgb3BhY2l0eT0iLjc0IiBkPSJNMyAxOGg1bTEgMTVoM20tOSA2aDMiLz48L2c+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NmZGRiYyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTE3LDEyMikiPjxjaXJjbGUgcj0iMzIiLz48Y2lyY2xlIHI9IjI4IiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0tMTIgMzZMMCAwbDEyIDM2IiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgwKSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDIyLjUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNDUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNjcuNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSg5MCkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMTIuNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMzUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMTU3LjUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMTgwKSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDIwMi41KSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDIyNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyNDcuNSkiPjxwYXRoIGQ9Ik0wIDB2LTMyIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3k9Ii0zMiIgcj0iMiIgZmlsbD0iI2ZmZGE4MCIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyNzApIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjkyLjUpIj48cGF0aCBkPSJNMCAwdi0zMiIgb3BhY2l0eT0iLjciLz48Y2lyY2xlIGN5PSItMzIiIHI9IjIiIGZpbGw9IiNmZmRhODAiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMzE1KSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDMzNy41KSI+PHBhdGggZD0iTTAgMHYtMzIiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeT0iLTMyIiByPSIyIiBmaWxsPSIjZmZkYTgwIi8+PC9nPjwvZz4KPHBhdGggZmlsbD0iIzBjMzQ0MCIgZD0iTTAgMTU1SDY0MFYyMDBIMHoiLz4KPHBhdGggZmlsbD0iIzEwNTE2MSIgZD0iTTAgMTY3SDY0MFYyMDBIMHoiLz4KPHBhdGggc3Ryb2tlPSIjOGNiZGIzIiBzdHJva2Utd2lkdGg9IjIiIGQ9Ik0xMDMgMTI4TDEwNCAxNjZNMTAyIDEyOFExNjIgMTg0IDI0NyAxMDdRMjc0IDEzNiAzODIgMTUxTTI0NyAxMDdMMjQ3IDE2NU03NyAxNTFIMzgzTTIxNSAxNTJMMjQ3IDEwNyAyNjYgMTUzIiBmaWxsPSJub25lIi8+CjxwYXRoIHN0cm9rZT0iI2ZmZDc4YSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMgNyIgZD0iTTUwIDE1NUg2MzUiLz4KPHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNODAgMTcwaDciLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNMTk3IDE3N2gyNiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC40MTAwMDAwMDAwMDAwMDAwMyIgZD0iTTMxNCAxODRoNDUiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNNDMxIDE5MWgyMiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNNTQ4IDE5OGg0MSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik0xMjUgMTc1aDE4Ii8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNMjQyIDE4MmgzNyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik0zNTkgMTg5aDE0Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNNDc2IDE5NmgzMyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC41MDUiIGQ9Ik01OTMgMTczaDEwIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjYiIGQ9Ik0xNzAgMTgwaDI5Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjY5NSIgZD0iTTI4NyAxODdoNDgiLz48cGF0aCBzdHJva2U9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuMjIiIGQ9Ik00MDQgMTk0aDI1Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjMxNSIgZD0iTTUyMSAxNzFoNDQiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNDEwMDAwMDAwMDAwMDAwMDMiIGQ9Ik05OCAxNzhoMjEiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNMjE1IDE4NWg0MCIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNMzMyIDE5MmgxNyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik00NDkgMTk5aDM2Ii8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNNTY2IDE3NmgxMyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik0xNDMgMTgzaDMyIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNMjYwIDE5MGg5Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjUwNSIgZD0iTTM3NyAxOTdoMjgiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNiIgZD0iTTQ5NCAxNzRoNDciLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNjk1IiBkPSJNNjExIDE4MWgyNCIvPjxwYXRoIHN0cm9rZT0iI2ZmZDk5MSIgb3BhY2l0eT0iMC4yMiIgZD0iTTE4OCAxODhoNDMiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNMzA1IDE5NWgyMCIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC40MTAwMDAwMDAwMDAwMDAwMyIgZD0iTTQyMiAxNzJoMzkiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNNTM5IDE3OWgxNiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNMTE2IDE4NmgzNSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik0yMzMgMTkzaDEyIi8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNMzUwIDE3MGgzMSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik00NjcgMTc3aDgiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNDEwMDAwMDAwMDAwMDAwMDMiIGQ9Ik01ODQgMTg0aDI3Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjUwNSIgZD0iTTE2MSAxOTFoNDYiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNiIgZD0iTTI3OCAxOThoMjMiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNjk1IiBkPSJNMzk1IDE3NWg0MiIvPjxwYXRoIHN0cm9rZT0iI2ZmZDk5MSIgb3BhY2l0eT0iMC4yMiIgZD0iTTUxMiAxODJoMTkiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNODkgMTg5aDM4Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNMjA2IDE5NmgxNSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC41MDUiIGQ9Ik0zMjMgMTczaDM0Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjYiIGQ9Ik00NDAgMTgwaDExIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjY5NSIgZD0iTTU1NyAxODdoMzAiLz48cGF0aCBzdHJva2U9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuMjIiIGQ9Ik0xMzQgMTk0aDciLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuMzE1IiBkPSJNMjUxIDE3MWgyNiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC40MTAwMDAwMDAwMDAwMDAwMyIgZD0iTTM2OCAxNzhoNDUiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNTA1IiBkPSJNNDg1IDE4NWgyMiIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42IiBkPSJNNjAyIDE5Mmg0MSIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC42OTUiIGQ9Ik0xNzkgMTk5aDE4Ii8+PHBhdGggc3Ryb2tlPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjIyIiBkPSJNMjk2IDE3NmgzNyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC4zMTUiIGQ9Ik00MTMgMTgzaDE0Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjQxMDAwMDAwMDAwMDAwMDAzIiBkPSJNNTMwIDE5MGgzMyIvPjxwYXRoIHN0cm9rZT0iIzdkZDJiZSIgb3BhY2l0eT0iMC41MDUiIGQ9Ik0xMDcgMTk3aDEwIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjYiIGQ9Ik0yMjQgMTc0aDI5Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjY5NSIgZD0iTTM0MSAxODFoNDgiLz48cGF0aCBzdHJva2U9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuMjIiIGQ9Ik00NTggMTg4aDI1Ii8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjMxNSIgZD0iTTU3NSAxOTVoNDQiLz48cGF0aCBzdHJva2U9IiM3ZGQyYmUiIG9wYWNpdHk9IjAuNDEwMDAwMDAwMDAwMDAwMDMiIGQ9Ik0xNTIgMTcyaDIxIi8+PHBhdGggc3Ryb2tlPSIjN2RkMmJlIiBvcGFjaXR5PSIwLjUwNSIgZD0iTTI2OSAxNzloNDAiLz4KPHBhdGggZmlsbD0iIzBjMzQ0MCIgZD0iTTQxMCAxNzVoNTJsLTExIDdoLTM1ek00MzIgMTQ2djI3aC0yMHpNNDM1IDE1NGwxNiAxOGgtMTZ6Ii8+CjwvZz48L3N2Zz4K';
+ rect(0,1245,1080,105,'#fbdda3');line('模擬招租  ·  示意插畫  ·  禁止刊登',76,1310,40,'#173741');
+}
+function materials(){
+ const arr=rows.filter(r=>!r.end).sort((a,b)=>b.done-a.done);
+ let r=arr.find(x=>x.id===mediaId)||arr[0];
+ if(!r){$('#view').innerHTML='<div class="panel empty">請先新增空屋。</div>';return}
+ mediaId=r.id;
+ $('#view').innerHTML=`<div class="report"><div class="panel pad space"><h2>選擇物件</h2><select aria-label="切換物件" id="media">${arr.map(x=>`<option value="${x.id}" ${r.id===x.id?'selected':''}>${esc(x.code)} · ${stages[stage(x)]}</option>`).join('')}</select><div class="soft"><h3>${esc(r.area)} · ${esc(r.type)}</h3><p>月租 $${fmt(r.rent)}　另收管理費 $${fmt(r.fee)}</p><p class="note">${esc(r.features||'尚未填寫特色')}</p></div>
+ ${btn('open:'+r.id,'檢視物件進度')}<h2>屋主回報預覽</h2><p class="note" style="white-space:pre-wrap">${esc(drafts(r).owner)}</p>${btn('owner:'+r.id,'開啟屋主回報')}</div><div class="panel pad space"><h2>招租草稿</h2>${creative(r)}</div></div>`;
+ if(kind===2&&r.done===5&&!r.end)poster(r)
+}
+function report(){
+ const m=stats(rows),closed=rows.filter(r=>r.end),set=rows.filter(r=>!r.end),allLeads=set.reduce((a,r)=>a+r.leads,0),visits=set.reduce((a,r)=>a+r.visits,0);
+ const bar=(title,n,total,suffix)=>`<div><div class="row between"><span>${esc(title)}</span><strong>${n} ${suffix}</strong></div><div class="bar"><i style="width:${100*n/(total||1)}%"></i></div></div>`;
+ $('#view').innerHTML=`<section class="report"><div class="panel pad space"><h2>空置中的 ${m.active} 戶</h2>${stages.slice(0,3).map((n,i)=>bar(n,set.filter(x=>stage(x)===i).length,m.active,'戶')).join('')}<div class="soft">合計 ${m.days} 戶日　<strong>估計已支付 $${fmt(m.accrued)}</strong><p class="note">僅計空置中的物件，包租支出每日約 $${fmt(m.daily)}。</p></div></div>
+ <div class="panel pad space"><h2>本輪換租成效</h2>${bar('累計詢問',allLeads,allLeads,'組')}${bar('已經帶看',visits,allLeads,'組')}<p>詢問轉帶看　<strong>${allLeads?(100*visits/allLeads).toFixed(1)+'%':'無詢問資料'}</strong></p><p class="note">限未結案物件，各戶分別計組，同組複看只計一次。不同物件間未去重。</p>
+ <p>已起租 ${closed.length} 戶　${closed.length?'平均空置 '+(closed.reduce((a,r)=>a+days(r),0)/closed.length).toFixed(1)+' 天':''}</p></div></section>
+ <div class="panel pad space"><div class="row between"><h2>待辦依到期日排序</h2>${btn('copyList','複製交接清單','','copy')}</div>
+ <div class="ledger"><table><thead><tr><th>物件</th><th>負責人</th><th>工作</th><th>跟進日</th><th>支出估算</th></tr></thead><tbody>${set.sort((a,b)=>a.due.localeCompare(b.due)).map(r=>`<tr><td>${btn('open:'+r.id,esc(r.code),'plain')}</td><td>${esc(r.owner)}</td><td>${action(r)}</td><td class="${urgent(r)?'hot':''}">${r.due}</td><td>$${fmt(cost(r))}</td></tr>`).join('')}</tbody></table></div><p class="note">${set.length?'點物件代號可更新進度。':'本店尚無空屋。'}</p><p id="copied" class="note"></p></div>`;
+}
+function download(blob,name){
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+async function copy(txt){
+ const status=(sheet.open?sheet:main).querySelector('#copied');
+ try{await navigator.clipboard.writeText(txt);status.textContent='已複製到剪貼簿，未對外傳送。'}
+ catch{status.innerHTML=`<label>瀏覽器限制自動複製，請選取下方內容。<textarea readonly rows="5">${esc(txt)}</textarea></label>`;status.querySelector('textarea').select()}
+}
+function resetView(){filter=-1;q='';sort=0;page=0;mediaId='';focusId=null;kind=0;render()}
+function help(){
+ show('資料與計算說明',`<div class="warn">此頁僅供虛構資料演練。所有示範物件、租金與進度均為虛構。</div>
+ <div><h3>如何開始</h3><p>選「河畔小築 C5」預覽草稿，或從「新增空屋」逐步完成點交、修繕、清潔、拍攝與核准，再登記模擬上架、帶看及起租日。</p></div>
+ <div><h3>支出如何估算</h3><p>空置起日為首個未收取新租的日子。算到今天或新租起日的前一天，以臺灣日曆日計。假設每月固定包租金均攤 30 天，各戶累計金額四捨五入至元後加總。每日估算以未結案戶的月包租金合計除以 30。</p></div>
+ <p class="note">金額用來判斷追蹤順序。未計免租期、修繕、管理費、稅費及簽約條件。包租金可能在出租後仍持續支付，不能直接當作虧損、節省金額或會計帳目。</p>
+ <div><h3>資料存放與退出</h3><p>只在目前瀏覽器分頁暫存，可以切換全部示範店。關閉分頁後可能遺失。沒有正式帳戶隔離、跨裝置同步或自動刊登。匯出 CSV 包含本店全清單，不含異動備註。</p></div>
+ <div class="row">${btn('reset',shop===0?'還原本店示範資料':'清空本測試店','danger')}${btn('x','關閉')}</div>`);
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-a]');if(!b)return;
+ const [a,v]=b.dataset.a.split(':');
+ const r=current();
+ labEvent(a);switch(a){
+ case 'x':sheet.close();break;
+ case 'page':page=Number(v);render();break;
+ case 'clear':resetView();break;
+ case 'help':help();break;
+ case 'filter':filter=+v;list();$('#filters .on')?.scrollIntoView({block:'nearest',inline:'nearest'});break;
+ case 'new':focusId=null;editor();break;
+ case 'open':case 'owner':focusId=v;kind=0;detail(a==='owner'?2:0);break;
+ case 'edit':editor(r);break;
+ case 'back':detail();break;
+ case 'tab':detail(+v);break;
+ case 'step':
+ if(r.done>=5||r.end)return;
+ if(r.done===4&&!confirm(`核准模擬內容？\n${r.area} ${r.type}\n月租 ${r.rent} 元、另收管理費 ${r.fee} 元\n${r.features||'未填特色'}\n確認已完成素材核對。僅模擬演練。`))return;
+ change({...r,done:r.done+1},steps[r.done]+'完成',r.done===4?'marketing':'detail');break;
+ case 'undo':
+ if(r.done&&(!r.live||confirm('將撤銷本次上架登記及核准。舊版刊登須另行人工處理，確定退回？')))change({...r,done:r.done-1,live:'',channel:''},`退回${steps[r.done-1]}${r.live?'，撤銷 '+r.channel+' '+r.live+' 上架登記':''}`);break;
+ case 'reopen':
+ if(confirm('要撤銷本次結案、恢復空置計算並重新核准嗎？'))change({...r,end:'',done:4,live:'',channel:'',due:today()},'撤銷結案，重新核稿');break;
+ case 'del':
+ if(confirm(`刪除本店測試物件「${r.code}」及其紀錄？此操作無法復原。`)&&save(rows.filter(x=>x.id!==r.id))){sheet.close();render();notify('已刪除測試物件')}break;
+ case 'reset':
+ if(confirm(`將重設「${places[shop]}」的所有演練資料，現有變更將遺失。確定繼續？`)&&save(shop===0?seed():[])){sheet.close();resetView()}break;
+ case 'kind':kind=+v;if(sheet.open)detail(1);else materials();break;
+ case 'copy':copy((sheet.open?sheet:main).querySelector('#copyText').textContent);break;
+ case 'copyList':copy(`【模擬交接】${places[shop]} · ${today()}\n`+rows.filter(x=>!x.end).sort((a,b)=>a.due.localeCompare(b.due)).map(x=>`${x.due}｜${x.code}｜${x.owner}｜${action(x)}`).join('\n'));break;
+ case 'png':{
+  const canvas=(sheet.open?sheet:main).querySelector('#poster');
+  if(canvas.dataset.ready!=='yes'){alert('插畫載入中，請稍後重試。');return}
+  canvas.toBlob(blob=>{if(blob)download(blob,`地策_模擬招租_${today()}.png`)});break
+ }
+ case 'csv':download(new Blob([exportRows(rows)],{type:'text/csv;charset=utf-8'}),`地策_${places[shop]}_${today()}.csv`);break;
+ }
+});
+document.addEventListener('change',e=>{
+ const val=e.target.value;
+ if(e.target.id==='sort'){sort=+val;list()}
+ if(e.target.id==='shop'){shop=+val;load();resetView()}
+ if(e.target.id==='media'){mediaId=val;materials()}
+});
+document.addEventListener('input',e=>{if(['hourly','monthly'].includes(e.target.id))labCost();if(e.target.id==='q'){q=e.target.value;list()}});
+window.addEventListener('storage',e=>{if(e.key===key()&&!sheet.open){load();render()}});
+let asOf=today();
+setInterval(()=>{if(!sheet.open&&asOf!==today()){asOf=today();render()}},30000);
+load();render();
+
+const labSeed=()=>seed().find(r=>r.code==='河畔小築 C5');
+const labTitles=['租屋平台','社群貼文','直式圖卡'];
+const labTask=`<div class="soft"><small>虛構案例　前金區 · 河畔小築 C5</small><h3>月租改為 12,200 元，管理費另收 500 元</h3><p class="note">把同一則變更套用至租屋平台、社群文字與圖卡。其他資料不變。</p></div>`;
+let times=[],order=[],pair=[],startAt=0,errN=0,changes=new Set(),clock=null;
+const sFmt=x=>Number(x/1000).toFixed(2);
+const readTime=()=>Math.max(0,performance.now()-startAt);
+function clearTimer(){if(clock)clearInterval(clock);clock=null}
+function labHome(){
+ clearTimer();
+ show('同案計時',`${labTask}<p>用相同的虛構物件做兩次。逐份修改需更新三份獨立底稿，地策則使用一份共用資料。兩邊都要檢查相同的六個數字。</p>
+ <div class="row">${btn('manualFirst','先逐份修改','primary')}${btn('diceFirst','先用地策')}</div>
+ <p class="note">每段從按「開始計時」至通過檢查。答錯可重試，重試時間照計。本測試未含登入、取件、對外上架、等待或實際帶看。若現有工具已同步三份內容，請另外實測原工具，逐份修改的成績不適用。</p>
+ ${times.length?labResults():''}<p class="note">僅存在本頁記憶體，重新整理即清除計時結果。全程不會改動物件清單，也不會送出資料。</p>`)
+}
+function labResults(){
+ const last=times.at(-1),diff=last.manual.ms-last.dice.ms;
+ return `<div class="space"><h3>第 ${times.length} 組結果</h3><div class="ledger"><table><thead><tr><th>操作</th><th>秒數</th><th>改動欄位</th><th>退回</th></tr></thead><tbody>${['manual','dice'].map(k=>`<tr><td>${k==='manual'?'逐份修改':'地策'}</td><td>${sFmt(last[k].ms)}</td><td>${last[k].count}</td><td>${last[k].errors}</td></tr>`).join('')}</tbody></table></div>
+ <div class="soft"><b>地策${diff>=0?'少用':'多用'} ${sFmt(Math.abs(diff))} 秒</b><p>兩邊均通過 6 個欄位檢查。只反映本組操作，無法直接推算整案節省。</p></div>
+ <div class="twins"><label class="label">自訂每小時成本（元）<input id="hourly" type="number" min="0" max="100000" step="1" placeholder="自行填入"></label><label class="label">每月同類改稿次數<input id="monthly" type="number" min="0" max="100000" step="1" placeholder="自行填入"></label></div>
+ <div id="worth" class="note" role="status">可選填成本與件數，換算本組時間差。</div><div class="row">${btn('labCSV','匯出全部計時 CSV','','download')}${btn('labExample','查看這次的成品')}</div></div>`
+}
+function labIntro(){
+ clearTimer();const mode=order[pair.length];
+ show('同案計時 · '+(pair.length+1)+' / 2',`${labTask}<h3>${mode==='manual'?'逐份修改三份底稿':'地策共用一份資料'}</h3><p>${mode==='manual'?'分別更新三份底稿的月租和管理費。':'更新物件的月租和管理費，系統會套用至三份素材。'}完成後按「確認並檢查」。</p><div class="row">${btn('labGo','開始計時','primary','clock')}${btn('lab','返回')}</div>`)
+}
+function labRun(){
+ const mode=order[pair.length],r=labSeed();
+ show(mode==='manual'?'逐份修改':'地策同步修改',`${labTask}<form id="labForm" class="space">
+ ${(mode==='manual'?labTitles:['共用物件']).map((v,i)=>`<div class="twins">${price(v+'月租','rent'+i,r.rent)}${price(v+'管理費','fee'+i,r.fee)}</div>`).join('')}
+ <div class="error" id="badLab" role="alert"></div><div class="row between">${submit('確認並檢查')}<span id="seconds">0.0 秒</span>${btn('lab','取消這組','plain')}</div></form>`);
+ const el=$('#labForm');errN=0;changes=new Set();
+ el.oninput=e=>changes.add(e.target.name);
+ el.onsubmit=e=>{
+  e.preventDefault();
+  const fd=new FormData(e.target),results=labTitles.map((v,i)=>{
+   const n=mode==='manual'?i:0;
+   return edit(r,{rent:+fd.get('rent'+n),fee:+fd.get('fee'+n)});
+  });
+  const errors=[];
+  results.forEach((item,i)=>{if(item.rent!==12200)errors.push(labTitles[i]+'月租');if(item.fee!==500)errors.push(labTitles[i]+'管理費')});
+  if(errors.length){errN++;$('#badLab').textContent='請重核 '+errors.join('、');return}
+  const ok=results.map(item=>({...item,done:5}));
+  const t1=drafts(ok[0]).portal,t2=drafts(ok[1]).social;
+  if(![t1,t2].every(x=>x.includes('12,200')&&x.includes('500'))){$('#badLab').textContent='輸出核對失敗，請中止測試。';return}
+  pair.push({mode,ms:readTime(),errors:errN,count:changes.size});clearTimer();
+  if(pair.length===1)labIntro();else{
+   times.push({order:order.join(' / '),manual:pair.find(x=>x.mode==='manual'),dice:pair.find(x=>x.mode==='dice')});labHome()
+  }
+ };
+ startAt=performance.now();
+ clock=setInterval(()=>{if(!sheet.open||!$('#seconds'))return clearTimer();$('#seconds').textContent=(readTime()/1000).toFixed(1)+' 秒'},100);
+}
+function labEvent(a){
+ if(a==='lab')labHome();
+ if(a==='manualFirst'||a==='diceFirst'){order=a==='manualFirst'?['manual','dice']:['dice','manual'];pair=[];labIntro()}
+ if(a==='labGo')labRun();
+ if(a==='labCSV'){
+ const lines=[['組別','順序','模式','秒','改動欄位數','退回次數','通過欄位'],...times.flatMap((p,i)=>['manual','dice'].map(k=>[i+1,p.order,k,sFmt(p[k].ms),p[k].count,p[k].errors,6]))];
+ download(new Blob(['\ufeff'+lines.map(x=>x.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),'地策_同案計時.csv');
+ }
+ if(a==='labExample'){
+  const item={...edit(labSeed(),{rent:12200,fee:500}),done:5};const data=drafts(item);
+  show('同案計時 · 素材預覽',`<p>逐份修改與共用物件使用相同的輸出模板。</p><div class="copy">${esc(data.portal)}</div><div class="copy">${esc(data.social)}</div><canvas class="poster" id="poster" width="1080" height="1350"></canvas>${btn('lab','回到結果')}`);poster(item)
+ }
+}
+function labCost(){
+ const v=$('#hourly'),n=$('#monthly'),last=times.at(-1);if(!v||!n||!last)return;
+ const value=(last.manual.ms-last.dice.ms)*Number(v.value)*Number(n.value)/3600000;
+ $('#worth').textContent=v.value!==''&&n.value!==''&&v.checkValidity()&&n.checkValidity()?`按本組換算，每月人力成本${value>=0?'減少':'增加'} NT$${Math.abs(value).toFixed(2)}。實際效益視工作方式而定。`:'請填入有效的每小時成本和每月次數。'
+}
+if(location.hash==='#compare')labHome();
+
+</script></body></html>
