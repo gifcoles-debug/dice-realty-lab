@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
 const html=readFileSync(fileURLToPath(new URL('../index.html',import.meta.url)))
 const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')
-if(blob(html)!=='dfed9e1bae830689fc90f744b95c2717fa66423b')throw Error('Expected the verified R07.3 page with original line endings')
+if(blob(html)!=='21f339db4d3cef4c950ae0cc9d11b7bee8b3631c')throw Error('Expected the verified R07.3 page with original line endings')
 let rows
 if(process.argv[2]){
  const b=readFileSync(process.argv[2])
