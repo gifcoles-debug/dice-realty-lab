@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hant-TW"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'sha384-IIMSMdR4C3oe5AhbHAapec5jjkWo9rQbiYmYgjXLX4V0utBBW0N7s6BuHPWUzGS5' 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'unsafe-inline'; script-src 'sha384-5QNlEkXLq5uO3kZGdHKKlUWE/FfML4u6DViwkHun7qXATZkHugYNVPObfnGP35Gj' 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f6f1">
 <title>地策｜房仲試用工作台</title>
 <meta name="description" content="拍下模擬委託書，核對模擬產調，取得四份文案、八張圖片與兩支直式短片。">
@@ -43,7 +43,7 @@ dialog{border:0;border-radius:16px;max-height:95vh;width:min(94vw,650px);padding
 #feedback{scroll-margin:15px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;margin-top:20px;background:white}#feedback summary{cursor:pointer;font-weight:700}#feedback label{display:block;font-size:.92rem;margin:10px 0}#feedback :is(select,textarea){color:inherit;font:inherit;border:1px solid #b7c7bd;border-radius:10px;display:block;padding:10px;width:100%;margin-top:6px;background:#fff}#feedback textarea{resize:vertical}#reply{white-space:pre-wrap;overflow-wrap:anywhere}.foot{flex-wrap:wrap}.choice{display:grid;gap:12px;grid-template-columns:1fr 1fr}.kicker{letter-spacing:.07em}.sample{margin-top:18px}.sample p{font-size:14px}
 @media(max-width:800px){.toolslist{grid-template-columns:1fr 1fr;gap:10px}.toolslist a{padding:14px}.toolslist b{font-size:1rem}.toolslist small{font-size:.82rem}.quick{gap:10px;font-size:.84rem}.quick button{padding:6px 10px}.brand span{display:none}.intro .demo{margin-top:15px}.intro{padding:20px}.intro p{font-size:.94rem}.intro .secure{font-size:.83rem;margin-top:12px}.photo{height:clamp(135px,20vh,190px);min-height:135px}.choice{grid-template-columns:1fr;gap:0}#tools{margin-top:22px}#tools h2{font-size:1.18rem}.stepper{margin-bottom:16px}.foot{font-size:.8rem}.hero .actions button{min-height:44px;padding:8px 10px}}
 @media(max-width:360px){.intro{padding:16px 13px}.toolslist a{padding:12px}.hero .actions button{font-size:14px}.quick{font-size:.78rem}}
-</style></head>
+.extra{padding:15px 0;border-block:1px solid var(--line)}.extra summary{cursor:pointer;font-weight:650}.extra p{font-size:.9rem;margin:10px 0}.extra a{display:block;padding:9px 0;color:#18604d;text-underline-offset:4px}</style></head>
 <body>
 <header class="wrap bar"><div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#164f3d"/><path d="M8 18 20 8l12 10v13H8zM15 31V19l5-4 5 4v12" stroke="#fffef3" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 22v9" stroke="#e6b976" stroke-width="3"/></svg>地策<span>房仲工作台</span></div><div class="quick"><button id="shareLink">複製試用網址</button><a href="#feedback">試用回饋</a></div></header>
 <main class="wrap">
@@ -60,7 +60,13 @@ dialog{border:0;border-radius:16px;max-height:95vh;width:min(94vw,650px);padding
 <input type="file" id="camera" accept="image/*" capture="environment" hidden><input type="file" id="album" accept="image/*" hidden></div>
 <figure class="photo"><img id="hero" alt="室內空間示意圖，木質客廳與落地窗"><small>AI 空間示意</small><figcaption class="caption"><strong>苓雅・三房含車位</strong><span>高雄市　／　模擬案例 460001</span></figcaption></figure>
 </div>
-<div id="tools"><h2>其他試用工具</h2><p class="help">各工具使用獨立範例，案件不會跨頁同步。</p><div class="toolslist"><a href="publish.html"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 4h16v16H4z M8 9h8M8 13h5M8 17h3"/></svg><b>刊登與改價</b><small>核對四個平台的草稿，演練降價與下架。</small></a><a href="shops.html"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 21V7l9-4 9 4v14M2 21h20M8 10h1m6 0h1M8 14h1m6 0h1M11 21v-4h2v4"/></svg><b>雙店案件</b><small>切換甲乙店，看詢問、結案與撤刊紀錄。</small></a><a href="relet/"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 11l10-8 10 8M5 10v11h14V10M10 21v-7h4v7"/></svg><b>空屋再招租</b><small>記錄整理進度，準備招租文案與海報。</small></a><a href="law.html"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 4h13v7M3 4v16h8M7 8h5M7 12h2M19 19l3 3M20 16a4 4 0 1 0-8 0 4 4 0 0 0 8 0"/></svg><b>法規與稅務</b><small>找法規、查核主題與各縣市官方入口。</small></a></div></div><div class="panel sample"><img id="thumb" alt="R06 模擬委託書縮圖"><div><h3>想用手機實際拍一張？</h3><p class="help">把樣張開在另一台裝置或列印，直式拍下完整白紙，保留四角和外框。</p></div><button class="btn" id="openSample">查看與下載樣張</button></div>
+<div id="tools"><h2>其他試用工具</h2><p class="help">各工具使用獨立範例，案件不會跨頁同步。</p><div class="toolslist"><a href="publish.html"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 4h16v16H4z M8 9h8M8 13h5M8 17h3"/></svg><b>刊登與改價</b><small>核對四個平台的草稿，演練降價與下架。</small></a><a href="shops.html"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 21V7l9-4 9 4v14M2 21h20M8 10h1m6 0h1M8 14h1m6 0h1M11 21v-4h2v4"/></svg><b>雙店案件</b><small>切換甲乙店，看詢問、結案與撤刊紀錄。</small></a><a href="relet/"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 11l10-8 10 8M5 10v11h14V10M10 21v-7h4v7"/></svg><b>空屋再招租</b><small>記錄整理進度，準備招租文案與海報。</small></a><a href="law.html"><i aria-hidden="true">↗</i><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 4h13v7M3 4v16h8M7 8h5M7 12h2M19 19l3 3M20 16a4 4 0 1 0-8 0 4 4 0 0 0 8 0"/></svg><b>法規與稅務</b><small>找法規、查核主題與各縣市官方入口。</small></a></div></div><details class="extra"><summary>進階工具與舊版入口</summary>
+<p>請只用合成範例。工作站核對台需另有 Windows 端產生的去識別回執。</p>
+<a href="r07/r073/">委託書跨頁配對、手寫數字與照片歸檔 ↗</a>
+<a href="r07/r075/">Windows 文件核對台 R07.5 ↗</a>
+<a href="r07/r074/">舊版文件核對台 R07.4 ↗</a>
+<a href="r07/">舊版行銷包 R07 ↗</a>
+</details><div class="panel sample"><img id="thumb" alt="模擬委託書縮圖"><div><h3>想用手機實際拍一張？</h3><p class="help">把樣張開在另一台裝置或列印，直式拍下完整白紙，保留四角和外框。</p></div><button class="btn" id="openSample">查看與下載樣張</button></div>
 </section>
 <section id="adjust" class="panel narrow" hidden>
 <div class="header"><h1>對準委託書四角</h1><p class="sub">拖曳綠色圓點到白紙四角，讓數字欄位朝右。照片若已是原始樣張，可直接辨識。</p></div>
@@ -91,11 +97,11 @@ dialog{border:0;border-radius:16px;max-height:95vh;width:min(94vw,650px);padding
 <div role="status" id="shareMsg" hidden></div>
 <details id="feedback"><summary>試用回饋　·　記下卡住的步驟</summary>
 <p class="help">只在本頁整理，請勿填寫個資。複製後貼回給分享網址的同事。</p>
-<div class="choice"><label>試用項目<select id="topic"><option>委託書辨識</option><option>核對建檔</option><option>模擬產調</option><option>行銷包</option><option>刊登與改價</option><option>雙店案件</option><option>空屋再招租</option><option>法規與稅務</option></select></label>
+<div class="choice"><label>試用項目<select id="topic"><option>委託書辨識</option><option>核對建檔</option><option>模擬產調</option><option>行銷包</option><option>刊登與改價</option><option>雙店案件</option><option>空屋再招租</option><option>法規與稅務</option><option>跨頁配對與照片歸檔</option><option>Windows 文件核對</option></select></label>
 <label>結果<select id="experience"><option>順利完成</option><option>操作不清楚</option><option>無法完成</option><option>資料有誤</option></select></label></div>
 <label>補充說明<textarea id="note" maxlength="500" rows="3" placeholder="使用什麼裝置？按哪個按鈕？看到什麼結果？"></textarea></label>
 <button class="main" id="copyFeedback">複製回饋</button><p role="status" id="reply"></p></details>
-<footer class="foot"><span>地策 R08　·　2026.12.28　／　不調件、不扣款、不對外刊登</span><button class="link" id="reset" hidden>清除本案・重新開始</button></footer>
+<footer class="foot"><span>地策 R08.1　·　2026.12.28　／　不調件、不扣款、不對外刊登</span><button class="link" id="reset" hidden>清除本案・重新開始</button></footer>
 </main>
 <dialog id="lightbox"><div class="split"><button id="closeDialog">關閉</button><a class="btn main" id="saveSample" download="地策_R06_模擬委託書.jpg">下載 JPG 樣張</a></div><img id="fullImage" alt="委託書完整影像"><p class="help">可用雙指放大檢視。</p></dialog>
 <script>'use strict';
@@ -1265,7 +1271,7 @@ window.addEventListener('hashchange',checkHash);checkHash()
 document.querySelector('.quick a').onclick=()=>{$('feedback').open=true}
 let shareTimer
 $('shareLink').onclick=async()=>{
- const link=new URL('./?v=20261228',location.href).href
+ const link=new URL('./?v=20261228b',location.href).href
  const el=$('shareMsg')
  try{await navigator.clipboard.writeText(link);el.textContent='試用網址已複製'}catch{el.textContent='請長按複製 '+link}
  clearTimeout(shareTimer);el.hidden=false;shareTimer=setTimeout(()=>el.hidden=true,6000)
